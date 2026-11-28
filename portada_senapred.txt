@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por tormentas eléctricas
+
+28-11-2026 13:05
+
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 27-11-2026 18:13
