@@ -18,9 +18,13 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Los Andes, San Esteban, Quillota, Limache, Concón y Quintero por crecida
+Se modifica cobertura de Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida
 
-28-11-2026 22:13
+29-11-2026 00:26
+
+Se declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida
+
+29-11-2026 00:13
 
 Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por tormentas eléctricas
 
