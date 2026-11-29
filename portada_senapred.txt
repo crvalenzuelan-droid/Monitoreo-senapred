@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Los Andes, San Esteban, Quillota, Limache, Concón y Quintero por crecida
+
+28-11-2026 22:13
+
 Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por tormentas eléctricas
 
 28-11-2026 13:05
@@ -33,10 +37,6 @@ Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna d
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
 27-11-2026 11:01
-
-Monitoreo Alerta Amarilla para las Provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso
-
-26-11-2026 21:24
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida
 
