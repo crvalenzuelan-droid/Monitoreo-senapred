@@ -18,21 +18,17 @@ Limpiar Filtros
 <<
 >>
 
-Se modifica cobertura de Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida
+Monitoreo Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida
 
-29-11-2026 00:26
+29-11-2026 20:15
 
-Se declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida
+Monitoreo Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida
 
-29-11-2026 00:13
+29-11-2026 19:16
 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 27-11-2026 18:13
-
-Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
-
-27-11-2026 16:57
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
@@ -49,10 +45,6 @@ Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 25-11-2026 13:09
-
-Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales
-
-24-11-2026 13:08
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
