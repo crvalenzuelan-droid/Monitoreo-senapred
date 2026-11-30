@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas
+
+30-11-2026 14:14
+
 Se modifica Alerta Temprana Preventiva para la Provincia de San Felipe, a excepción de las comunas de Putaendo y Panquehue; y las comunas de Quillota, Limache, Concón y Quintero por crecida
 
 30-11-2026 02:39
