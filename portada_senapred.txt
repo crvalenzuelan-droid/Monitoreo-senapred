@@ -18,13 +18,17 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida
+Se modifica Alerta Temprana Preventiva para la Provincia de San Felipe, a excepción de las comunas de Putaendo y Panquehue; y las comunas de Quillota, Limache, Concón y Quintero por crecida
 
-29-11-2026 20:15
+30-11-2026 02:39
 
-Monitoreo Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida
+Se modifica Alerta Amarilla para las comunas de Los Andes, San Esteban y Panquehue por crecida
 
-29-11-2026 19:16
+30-11-2026 02:07
+
+Se declara Alerta Roja para la comuna de Putaendo por desborde
+
+30-11-2026 01:19
 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
