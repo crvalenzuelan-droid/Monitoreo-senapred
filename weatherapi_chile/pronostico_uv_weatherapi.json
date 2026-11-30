@@ -1,9 +1,9 @@
 {
   "fuente": "WeatherAPI.com",
-  "fecha_pronostico": "2026-11-29",
-  "fecha_generacion_chile": "2026-11-29T08:24:45.836849-03:00",
+  "fecha_pronostico": "2026-11-30",
+  "fecha_generacion_chile": "2026-11-30T09:59:01.469840-03:00",
   "hora_uv_reporte_referencia": "08:00",
-  "maximo_nacional": 14.8,
+  "maximo_nacional": 14.3,
   "regiones": [
     {
       "region": "Arica y Parinacota",
@@ -11,10 +11,10 @@
       "uv_hora_reporte": 0.3,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 14.6,
-      "uv_maximo_horario": 14.6,
-      "uv_maximo": 14.6,
-      "hora_uv_maximo": "14:00",
+      "uv_diario_api": 12.9,
+      "uv_maximo_horario": 12.9,
+      "uv_maximo": 12.9,
+      "hora_uv_maximo": "13:00",
       "categoria": "Extremo"
     },
     {
@@ -23,22 +23,22 @@
       "uv_hora_reporte": 0.4,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 14.8,
-      "uv_maximo_horario": 14.8,
-      "uv_maximo": 14.8,
-      "hora_uv_maximo": "14:00",
+      "uv_diario_api": 14.1,
+      "uv_maximo_horario": 14.1,
+      "uv_maximo": 14.1,
+      "hora_uv_maximo": "13:00",
       "categoria": "Extremo"
     },
     {
       "region": "Antofagasta",
       "ciudad_referencia": "Antofagasta",
-      "uv_hora_reporte": 0.4,
+      "uv_hora_reporte": 0.5,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 13.5,
-      "uv_maximo_horario": 13.5,
-      "uv_maximo": 13.5,
-      "hora_uv_maximo": "13:00",
+      "uv_diario_api": 14.3,
+      "uv_maximo_horario": 14.3,
+      "uv_maximo": 14.3,
+      "hora_uv_maximo": "14:00",
       "categoria": "Extremo"
     },
     {
@@ -56,12 +56,12 @@
     {
       "region": "Coquimbo",
       "ciudad_referencia": "La Serena",
-      "uv_hora_reporte": 0.5,
+      "uv_hora_reporte": 0.4,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 12.6,
-      "uv_maximo_horario": 12.6,
-      "uv_maximo": 12.6,
+      "uv_diario_api": 12.2,
+      "uv_maximo_horario": 12.2,
+      "uv_maximo": 12.2,
       "hora_uv_maximo": "14:00",
       "categoria": "Extremo"
     },
@@ -71,11 +71,11 @@
       "uv_hora_reporte": 0.4,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.4,
-      "uv_maximo_horario": 11.4,
-      "uv_maximo": 11.4,
+      "uv_diario_api": 10.9,
+      "uv_maximo_horario": 10.9,
+      "uv_maximo": 10.9,
       "hora_uv_maximo": "14:00",
-      "categoria": "Extremo"
+      "categoria": "Muy Alto"
     },
     {
       "region": "Metropolitana",
@@ -83,35 +83,35 @@
       "uv_hora_reporte": 0.5,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.0,
-      "uv_maximo_horario": 11.0,
-      "uv_maximo": 11.0,
+      "uv_diario_api": 10.4,
+      "uv_maximo_horario": 10.4,
+      "uv_maximo": 10.4,
       "hora_uv_maximo": "14:00",
-      "categoria": "Extremo"
+      "categoria": "Muy Alto"
     },
     {
       "region": "O´Higgins",
       "ciudad_referencia": "Rancagua",
-      "uv_hora_reporte": 0.6,
+      "uv_hora_reporte": 0.5,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.2,
-      "uv_maximo_horario": 11.2,
-      "uv_maximo": 11.2,
+      "uv_diario_api": 10.2,
+      "uv_maximo_horario": 10.2,
+      "uv_maximo": 10.2,
       "hora_uv_maximo": "14:00",
-      "categoria": "Extremo"
+      "categoria": "Muy Alto"
     },
     {
       "region": "Maule",
       "ciudad_referencia": "Talca",
-      "uv_hora_reporte": 0.5,
+      "uv_hora_reporte": 0.4,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.3,
-      "uv_maximo_horario": 11.3,
-      "uv_maximo": 11.3,
+      "uv_diario_api": 10.2,
+      "uv_maximo_horario": 10.2,
+      "uv_maximo": 10.2,
       "hora_uv_maximo": "14:00",
-      "categoria": "Extremo"
+      "categoria": "Muy Alto"
     },
     {
       "region": "Ñuble",
@@ -119,33 +119,33 @@
       "uv_hora_reporte": 0.5,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.2,
-      "uv_maximo_horario": 11.2,
-      "uv_maximo": 11.2,
+      "uv_diario_api": 11.0,
+      "uv_maximo_horario": 11.0,
+      "uv_maximo": 11.0,
       "hora_uv_maximo": "14:00",
       "categoria": "Extremo"
     },
     {
       "region": "Biobío",
       "ciudad_referencia": "Concepción",
-      "uv_hora_reporte": 0.4,
+      "uv_hora_reporte": 0.5,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.2,
-      "uv_maximo_horario": 11.2,
-      "uv_maximo": 11.2,
+      "uv_diario_api": 11.5,
+      "uv_maximo_horario": 11.5,
+      "uv_maximo": 11.5,
       "hora_uv_maximo": "14:00",
       "categoria": "Extremo"
     },
     {
       "region": "La Araucanía",
       "ciudad_referencia": "Temuco",
-      "uv_hora_reporte": 0.5,
+      "uv_hora_reporte": 0.6,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 11.0,
-      "uv_maximo_horario": 11.0,
-      "uv_maximo": 11.0,
+      "uv_diario_api": 11.1,
+      "uv_maximo_horario": 11.1,
+      "uv_maximo": 11.1,
       "hora_uv_maximo": "14:00",
       "categoria": "Extremo"
     },
@@ -167,6 +167,18 @@
       "uv_hora_reporte": 0.6,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
+      "uv_diario_api": 10.2,
+      "uv_maximo_horario": 10.2,
+      "uv_maximo": 10.2,
+      "hora_uv_maximo": "14:00",
+      "categoria": "Muy Alto"
+    },
+    {
+      "region": "Aysén",
+      "ciudad_referencia": "Coyhaique",
+      "uv_hora_reporte": 0.6,
+      "hora_reporte_uv": "08:00",
+      "categoria_uv_hora": "Bajo",
       "uv_diario_api": 9.9,
       "uv_maximo_horario": 9.9,
       "uv_maximo": 9.9,
@@ -174,28 +186,16 @@
       "categoria": "Muy Alto"
     },
     {
-      "region": "Aysén",
-      "ciudad_referencia": "Coyhaique",
-      "uv_hora_reporte": 0.7,
-      "hora_reporte_uv": "08:00",
-      "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 9.7,
-      "uv_maximo_horario": 9.7,
-      "uv_maximo": 9.7,
-      "hora_uv_maximo": "14:00",
-      "categoria": "Muy Alto"
-    },
-    {
       "region": "Magallanes",
       "ciudad_referencia": "Punta Arenas",
-      "uv_hora_reporte": 0.5,
+      "uv_hora_reporte": 0.6,
       "hora_reporte_uv": "08:00",
       "categoria_uv_hora": "Bajo",
-      "uv_diario_api": 7.5,
-      "uv_maximo_horario": 7.5,
-      "uv_maximo": 7.5,
-      "hora_uv_maximo": "14:00",
-      "categoria": "Alto"
+      "uv_diario_api": 3.6,
+      "uv_maximo_horario": 3.6,
+      "uv_maximo": 3.6,
+      "hora_uv_maximo": "15:00",
+      "categoria": "Moderado"
     }
   ]
 }
