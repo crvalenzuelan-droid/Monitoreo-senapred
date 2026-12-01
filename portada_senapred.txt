@@ -18,13 +18,21 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
+
+01-12-2026 13:32
+
+Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
+
+01-12-2026 11:31
+
+Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida
+
+01-12-2026 11:08
+
 Se modifica Alerta Temprana Preventiva para las comunas de San Felipe, Catemu, Llayllay y Santa María por crecida
 
 30-11-2026 21:27
-
-Se modifica Alerta Amarilla para las comunas de Los Andes, San Esteban y Panquehue, Concón, Quintero, Limache y Quillota por crecida
-
-30-11-2026 21:05
 
 Se declara Alerta Roja para la comuna de Putaendo por desborde
 
