@@ -4,133 +4,133 @@
 <link>https://www.weatherapi.com/</link>
 <description>Pronóstico diario de temperaturas y UV por región de Chile</description>
 <language>es-cl</language>
-<lastBuildDate>Tue, 01 Dec 2026 10:06:55 -0300</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 11:48:36 -0300</lastBuildDate>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Arica y Parinacota | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Arica y Parinacota]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Arica y Parinacota|CiudadReferencia=Arica|TemperaturaActual=24.2|TemperaturaMinima=22.5|TemperaturaMaxima=25.5|SensacionTermica=24.9|Humedad=74.0|VientoMaximo=20.2|ProbabilidadLluvia=19|Condicion=Parcialmente nublado|UVHoraReporte=0.3|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.7|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Arica y Parinacota|CiudadReferencia=Arica|TemperaturaActual=24.7|TemperaturaMinima=22.7|TemperaturaMaxima=25.8|SensacionTermica=25.2|Humedad=73.0|VientoMaximo=19.4|ProbabilidadLluvia=19|Condicion=Parcialmente nublado|UVHoraReporte=0.3|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.7|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Tarapacá | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Tarapacá]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Tarapacá|CiudadReferencia=Iquique|TemperaturaActual=23.2|TemperaturaMinima=19.5|TemperaturaMaxima=26.4|SensacionTermica=24.8|Humedad=68.0|VientoMaximo=11.5|ProbabilidadLluvia=9|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.7|HoraUVMaximo=13:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Tarapacá|CiudadReferencia=Iquique|TemperaturaActual=24.8|TemperaturaMinima=19.7|TemperaturaMaxima=26.9|SensacionTermica=26.2|Humedad=65.0|VientoMaximo=11.9|ProbabilidadLluvia=10|Condicion=Parcialmente nublado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.7|HoraUVMaximo=13:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Antofagasta | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Antofagasta]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Antofagasta|CiudadReferencia=Antofagasta|TemperaturaActual=22.2|TemperaturaMinima=15.8|TemperaturaMaxima=26.0|SensacionTermica=22.4|Humedad=60.0|VientoMaximo=22.0|ProbabilidadLluvia=7|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Antofagasta|CiudadReferencia=Antofagasta|TemperaturaActual=24.4|TemperaturaMinima=16.1|TemperaturaMaxima=26.1|SensacionTermica=23.9|Humedad=54.0|VientoMaximo=22.0|ProbabilidadLluvia=7|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Atacama | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Atacama]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Atacama|CiudadReferencia=Copiapó|TemperaturaActual=19.3|TemperaturaMinima=14.9|TemperaturaMaxima=26.5|SensacionTermica=19.5|Humedad=68.0|VientoMaximo=17.3|ProbabilidadLluvia=9|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Atacama|CiudadReferencia=Copiapó|TemperaturaActual=21.2|TemperaturaMinima=15.0|TemperaturaMaxima=26.5|SensacionTermica=21.0|Humedad=61.0|VientoMaximo=16.2|ProbabilidadLluvia=17|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Coquimbo | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Coquimbo]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Coquimbo|CiudadReferencia=La Serena|TemperaturaActual=19.9|TemperaturaMinima=16.4|TemperaturaMaxima=22.6|SensacionTermica=19.9|Humedad=72.0|VientoMaximo=13.0|ProbabilidadLluvia=11|Condicion=Parcialmente nublado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Coquimbo|CiudadReferencia=La Serena|TemperaturaActual=20.8|TemperaturaMinima=16.5|TemperaturaMaxima=22.8|SensacionTermica=20.5|Humedad=69.0|VientoMaximo=12.2|ProbabilidadLluvia=17|Condicion=Parcialmente nublado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Valparaíso | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Valparaíso]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Valparaíso|CiudadReferencia=Valparaíso|TemperaturaActual=19.4|TemperaturaMinima=13.8|TemperaturaMaxima=21.6|SensacionTermica=19.2|Humedad=73.0|VientoMaximo=16.2|ProbabilidadLluvia=14|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.8|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Valparaíso|CiudadReferencia=Valparaíso|TemperaturaActual=20.1|TemperaturaMinima=13.9|TemperaturaMaxima=21.2|SensacionTermica=19.1|Humedad=69.0|VientoMaximo=15.8|ProbabilidadLluvia=13|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.8|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Metropolitana | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Metropolitana]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Metropolitana|CiudadReferencia=Santiago|TemperaturaActual=23.3|TemperaturaMinima=17.1|TemperaturaMaxima=30.2|SensacionTermica=23.2|Humedad=50.0|VientoMaximo=16.2|ProbabilidadLluvia=17|Condicion=Parcialmente nublado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.9|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Metropolitana|CiudadReferencia=Santiago|TemperaturaActual=24.9|TemperaturaMinima=16.5|TemperaturaMaxima=29.8|SensacionTermica=24.8|Humedad=48.0|VientoMaximo=16.9|ProbabilidadLluvia=36|Condicion=Parcialmente nublado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.9|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | O´Higgins | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|O´Higgins]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=O´Higgins|CiudadReferencia=Rancagua|TemperaturaActual=21.2|TemperaturaMinima=14.9|TemperaturaMaxima=28.4|SensacionTermica=21.6|Humedad=64.0|VientoMaximo=8.6|ProbabilidadLluvia=36|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.9|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=O´Higgins|CiudadReferencia=Rancagua|TemperaturaActual=22.5|TemperaturaMinima=14.3|TemperaturaMaxima=28.1|SensacionTermica=22.8|Humedad=61.0|VientoMaximo=9.0|ProbabilidadLluvia=17|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.9|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Maule | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Maule]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Maule|CiudadReferencia=Talca|TemperaturaActual=21.3|TemperaturaMinima=13.6|TemperaturaMaxima=31.0|SensacionTermica=20.6|Humedad=57.0|VientoMaximo=7.9|ProbabilidadLluvia=3|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Maule|CiudadReferencia=Talca|TemperaturaActual=23.7|TemperaturaMinima=13.5|TemperaturaMaxima=30.9|SensacionTermica=22.9|Humedad=50.0|VientoMaximo=8.3|ProbabilidadLluvia=3|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Ñuble | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Ñuble]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Ñuble|CiudadReferencia=Chillán|TemperaturaActual=18.9|TemperaturaMinima=13.0|TemperaturaMaxima=30.0|SensacionTermica=16.0|Humedad=52.0|VientoMaximo=14.0|ProbabilidadLluvia=2|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Ñuble|CiudadReferencia=Chillán|TemperaturaActual=21.7|TemperaturaMinima=13.0|TemperaturaMaxima=30.0|SensacionTermica=19.0|Humedad=46.0|VientoMaximo=14.0|ProbabilidadLluvia=2|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Biobío | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Biobío]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Biobío|CiudadReferencia=Concepción|TemperaturaActual=19.7|TemperaturaMinima=11.9|TemperaturaMaxima=27.5|SensacionTermica=17.9|Humedad=41.0|VientoMaximo=10.8|ProbabilidadLluvia=2|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Biobío|CiudadReferencia=Concepción|TemperaturaActual=22.7|TemperaturaMinima=12.2|TemperaturaMaxima=27.5|SensacionTermica=21.1|Humedad=34.0|VientoMaximo=10.8|ProbabilidadLluvia=2|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | La Araucanía | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|La Araucanía]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=La Araucanía|CiudadReferencia=Temuco|TemperaturaActual=13.8|TemperaturaMinima=7.0|TemperaturaMaxima=23.0|SensacionTermica=11.0|Humedad=65.0|VientoMaximo=15.8|ProbabilidadLluvia=6|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=La Araucanía|CiudadReferencia=Temuco|TemperaturaActual=15.7|TemperaturaMinima=7.0|TemperaturaMaxima=22.8|SensacionTermica=12.9|Humedad=60.0|VientoMaximo=15.5|ProbabilidadLluvia=6|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Los Ríos | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Los Ríos]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Los Ríos|CiudadReferencia=Valdivia|TemperaturaActual=14.8|TemperaturaMinima=8.2|TemperaturaMaxima=23.7|SensacionTermica=11.4|Humedad=59.0|VientoMaximo=13.7|ProbabilidadLluvia=3|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.1|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Los Ríos|CiudadReferencia=Valdivia|TemperaturaActual=16.8|TemperaturaMinima=8.4|TemperaturaMaxima=23.9|SensacionTermica=13.5|Humedad=52.0|VientoMaximo=13.3|ProbabilidadLluvia=3|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.1|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Los Lagos | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Los Lagos]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Los Lagos|CiudadReferencia=Puerto Montt|TemperaturaActual=13.4|TemperaturaMinima=11.3|TemperaturaMaxima=17.4|SensacionTermica=8.3|Humedad=67.0|VientoMaximo=25.6|ProbabilidadLluvia=8|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=10.8|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Los Lagos|CiudadReferencia=Puerto Montt|TemperaturaActual=14.5|TemperaturaMinima=11.3|TemperaturaMaxima=17.4|SensacionTermica=9.2|Humedad=62.0|VientoMaximo=25.2|ProbabilidadLluvia=8|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=10.8|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Aysén | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Aysén]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Aysén|CiudadReferencia=Coyhaique|TemperaturaActual=10.9|TemperaturaMinima=2.7|TemperaturaMaxima=20.1|SensacionTermica=8.8|Humedad=61.0|VientoMaximo=9.7|ProbabilidadLluvia=4|Condicion=Soleado|UVHoraReporte=0.8|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=10.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Aysén|CiudadReferencia=Coyhaique|TemperaturaActual=13.1|TemperaturaMinima=2.7|TemperaturaMaxima=20.1|SensacionTermica=11.2|Humedad=54.0|VientoMaximo=9.7|ProbabilidadLluvia=4|Condicion=Soleado|UVHoraReporte=0.8|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=10.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 
 <item>
 <title><![CDATA[Pronóstico Temperaturas | Magallanes | 01-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
 <guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|01-12-2026|Magallanes]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Magallanes|CiudadReferencia=Punta Arenas|TemperaturaActual=8.9|TemperaturaMinima=4.5|TemperaturaMaxima=11.8|SensacionTermica=4.9|Humedad=52.0|VientoMaximo=34.6|ProbabilidadLluvia=17|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.9|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=8.2|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
-<pubDate>Tue, 01 Dec 2026 10:06:55 -0300</pubDate>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=01-12-2026|Region=Magallanes|CiudadReferencia=Punta Arenas|TemperaturaActual=9.6|TemperaturaMinima=4.5|TemperaturaMaxima=11.8|SensacionTermica=5.2|Humedad=49.0|VientoMaximo=33.8|ProbabilidadLluvia=17|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.9|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=8.2|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
+<pubDate>Tue, 01 Dec 2026 11:48:36 -0300</pubDate>
 </item>
 </channel></rss>
