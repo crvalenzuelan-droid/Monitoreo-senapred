@@ -1,16 +1,16 @@
 [
   {
-    "id_alerta": "Se declara Alerta Roja para la comuna de Queilén por incendio forestal|01-12-2026 19:00",
+    "id_alerta": "Se declara Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales|02-12-2026 00:15",
     "accion": "Se declara",
-    "tipo": "Roja",
-    "prioridad": "Alta",
-    "region": "No identificada",
-    "nivel_cobertura": "No identificada",
-    "ubicacion_cobertura": "",
-    "fecha_senapred": "01-12-2026 19:00",
-    "titulo": "Se declara Alerta Roja para la comuna de Queilén por incendio forestal",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-queilen-por-incendio-forestal-2026-12-01-19-01-37",
-    "detalle": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Queilén se informa el siguiente detalle:\n\nNombre del incendio\n\n\t\n\nChomio\n\n\n\n\nSuperficie\n\n\t\n\n0.01 (ha)\n\n\n\n\nRecursos\n\n\t\n\nBomberos de Queilén; brigada de CONAF.\n\n\n\n\nObservaciones\n\n\t\n\nIncendio se encuentra cercano a sectores poblados.\n\n\n\n\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Queilén por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\n\n\n\n\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento."
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "Ñuble",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "Ñuble",
+    "fecha_senapred": "02-12-2026 00:15",
+    "titulo": "Se declara Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-02-00-18-20",
+    "detalle": "Nosotros\nIniciativas\nParticipación Ciudadana\nSismos / Alertas\n\nSe declara Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales\n\nRegión de Ñuble\n\n02-12-2026 00:15\n\nLa Dirección Regional de SENAPRED declara Alerta Temprana Preventiva regional por amenaza de incendios forestales con base en el informe de alerta técnica emitido por la Dirección Regional de CONAF, que señala lo siguiente:\n\nJustificación general: Aumento de la probabilidad de generación y propagación de incendios forestales.\n\nJustificación específica: Pronóstico de vientos de dirección este (raco, puelche), con velocidades entre 40 y 60 km/h y rachas máximas de hasta 70 km/h, para el miércoles 02 de diciembre en sectores de cordillera y precordillera, junto con temperaturas máximas que alcanzarán los 33 °C.\n\nEsta declaración estará vigente a contar de la hora del presente informe y hasta que las condiciones así lo ameriten."
   },
   {
     "id_alerta": "Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas|01-12-2026 13:32",

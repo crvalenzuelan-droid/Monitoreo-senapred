@@ -18,9 +18,9 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Roja para la comuna de Queilén por incendio forestal
+Se declara Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales
 
-01-12-2026 19:00
+02-12-2026 00:15
 
 Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
 
