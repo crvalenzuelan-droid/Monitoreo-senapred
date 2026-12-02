@@ -18,6 +18,22 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
+
+02-12-2026 19:35
+
+Se declara Alerta Roja para la comuna de Tierra Amarilla por desborde y cancela Alerta Amarilla por crecida
+
+02-12-2026 18:30
+
+Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso
+
+02-12-2026 17:22
+
+Se declara Alerta Temprana Preventiva para las comunas de Punta Arenas y Cabo de Hornos por precipitaciones
+
+02-12-2026 12:06
+
 Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
 
 02-12-2026 10:20
@@ -25,10 +41,6 @@ Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de
 Se declara Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales
 
 02-12-2026 00:15
-
-Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
-
-01-12-2026 13:32
 
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
 
@@ -57,14 +69,6 @@ Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por a
 Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida
 
 26-11-2026 18:42
-
-Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
-
-25-11-2026 22:30
-
-Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
-
-25-11-2026 13:09
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
