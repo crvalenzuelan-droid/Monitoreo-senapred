@@ -18,13 +18,13 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde
+
+03-12-2026 15:10
+
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 02-12-2026 19:35
-
-Se declara Alerta Roja para la comuna de Tierra Amarilla por desborde y cancela Alerta Amarilla por crecida
-
-02-12-2026 18:30
 
 Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso
 
