@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas
+
+04-12-2026 12:37
+
 Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida
 
 03-12-2026 23:01
@@ -33,10 +37,6 @@ Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Sa
 Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso
 
 02-12-2026 17:22
-
-Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
-
-02-12-2026 10:20
 
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
 

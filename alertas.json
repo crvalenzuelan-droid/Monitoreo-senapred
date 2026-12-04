@@ -1,5 +1,18 @@
 [
   {
+    "id_alerta": "Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas|04-12-2026 12:37",
+    "accion": "Se declara",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "La Araucanía",
+    "nivel_cobertura": "Comuna",
+    "ubicacion_cobertura": "villarrica,curarrehue,pucon",
+    "fecha_senapred": "04-12-2026 12:37",
+    "titulo": "Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-collipulli-lonquimay-curacautin-cunco-melipeuco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-04-12-39-24",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A658\n\n\t\n\nProbables tormentas eléctricas en precordillera y cordillera de la región.\n\n\t\n\n04-12\n\n\t\n\n05-12\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED de La Araucanía declara Alerta Temprana Preventiva por tormentas eléctricas para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue, vigente desde hoy y hasta que las condiciones así lo ameriten.\n\n\n\n\nLa declaración de esta alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) con el fin de actuar oportunamente frente a eventuales situaciones de emergencia."
+  },
+  {
     "id_alerta": "Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida|03-12-2026 23:01",
     "accion": "Monitoreo",
     "tipo": "Amarilla",
@@ -50,18 +63,5 @@
     "titulo": "Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-la-araucania-por-calor-intenso-2026-12-02-17-24-35",
     "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía:\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA206-1\n\n\t\n\nEvento de altas temperaturas extremas en zonas valle y precordillera (31-34°C).\n\n\t\n\n02-12\n\n\t\n\n04-12\n\n\t\n\nAbrir Aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\n\n\n\nCon la declaración de esta alerta se alistarán escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de minimizar los efectos negativos en las personas, sus bienes y el medio ambiente.\n\n\n\n\nSENAPRED recomienda a la población protegerse y extremar las precauciones ante los riesgos derivados del calor intenso, con especial atención a la población más vulnerable, quienes deben limitar su exposición al sol y mantener su hidratación. Además, se aconseja estar informado a través de los medios de comunicación respecto del pronóstico del tiempo."
-  },
-  {
-    "id_alerta": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales|02-12-2026 10:20",
-    "accion": "Se declara",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Biobío",
-    "nivel_cobertura": "Región",
-    "ubicacion_cobertura": "Biobío",
-    "fecha_senapred": "02-12-2026 10:20",
-    "titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17",
-    "detalle": "En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Biobío, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten."
   }
 ]
