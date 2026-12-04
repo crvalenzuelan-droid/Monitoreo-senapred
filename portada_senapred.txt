@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida
+
+03-12-2026 23:01
+
 Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde
 
 03-12-2026 15:10
@@ -30,10 +34,6 @@ Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso
 
 02-12-2026 17:22
 
-Se declara Alerta Temprana Preventiva para las comunas de Punta Arenas y Cabo de Hornos por precipitaciones
-
-02-12-2026 12:06
-
 Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
 
 02-12-2026 10:20
@@ -41,10 +41,6 @@ Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
 
 01-12-2026 11:31
-
-Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida
-
-01-12-2026 11:08
 
 Se modifica Alerta Temprana Preventiva para las comunas de San Felipe, Catemu, Llayllay y Santa María por crecida
 
