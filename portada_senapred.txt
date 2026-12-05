@@ -18,13 +18,17 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por incendio forestal
+
+04-12-2026 22:00
+
 Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas
 
 04-12-2026 21:00
 
-Monitoreo Alerta Roja para la comuna de Alto del Carmen, por incendio forestal
+Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
-04-12-2026 20:50
+04-12-2026 19:45
 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
@@ -54,14 +58,6 @@ Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se ca
 
 03-12-2026 15:10
 
-Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso
-
-02-12-2026 17:22
-
-Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
-
-01-12-2026 11:31
-
 Se declara Alerta Roja para la comuna de Putaendo por desborde
 
 30-11-2026 01:19
@@ -70,17 +66,9 @@ Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por 
 
 26-11-2026 18:42
 
-Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
-
-21-11-2026 07:08
-
 Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida
 
 18-11-2026 13:00
-
-Modifica cobertura de Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida
-
-11-11-2026 16:01
 
 Ayuda
 Biblio GRD
