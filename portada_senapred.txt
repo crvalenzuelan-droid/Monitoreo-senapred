@@ -18,21 +18,41 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas
+Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas
 
-04-12-2026 12:37
+04-12-2026 21:00
 
-Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida
+Monitoreo Alerta Roja para la comuna de Alto del Carmen, por incendio forestal
 
-03-12-2026 23:01
+04-12-2026 20:50
+
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
+
+04-12-2026 19:11
+
+Se modifica Alerta Amarilla para las comunas de San Felipe y Panquehue por crecida
+
+04-12-2026 18:31
+
+Se modifica Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas
+
+04-12-2026 18:17
+
+Se modifica Alerta Temprana Preventiva para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay Llay, Catemu y Santa María por crecida
+
+04-12-2026 17:43
+
+Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
+
+04-12-2026 17:23
+
+Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
+
+04-12-2026 17:01
 
 Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde
 
 03-12-2026 15:10
-
-Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
-
-02-12-2026 19:35
 
 Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso
 
@@ -42,21 +62,9 @@ Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amena
 
 01-12-2026 11:31
 
-Se modifica Alerta Temprana Preventiva para las comunas de San Felipe, Catemu, Llayllay y Santa María por crecida
-
-30-11-2026 21:27
-
 Se declara Alerta Roja para la comuna de Putaendo por desborde
 
 30-11-2026 01:19
-
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-27-11-2026 18:13
-
-Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
-
-27-11-2026 11:01
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida
 

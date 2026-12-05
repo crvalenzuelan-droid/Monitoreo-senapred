@@ -5,46 +5,46 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Fri, 04 Dec 2026 17:27:53 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:14:38 GMT</lastBuildDate>
 
 <item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-collipulli-lonquimay-curacautin-cunco-melipeuco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-04-12-39-24</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas|04-12-2026 12:37]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=04-12-2026 12:37|NivelCobertura=Comuna|UbicacionCobertura=villarrica,curarrehue,pucon]]></description>
-<pubDate>Fri, 04 Dec 2026 17:27:53 GMT</pubDate>
+<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-04-21-12-15</link>
+<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas|04-12-2026 21:00]]></guid>
+<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Los Ríos|Prioridad=Baja|Fecha=04-12-2026 21:00|NivelCobertura=Región|UbicacionCobertura=Los Ríos]]></description>
+<pubDate>Sat, 05 Dec 2026 00:14:38 GMT</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida]]></title>
+<title><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen, por incendio forestal]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-incendio-forestal-2026-12-04-19-00-56</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen, por incendio forestal|04-12-2026 20:50]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Atacama|Prioridad=Alta|Fecha=04-12-2026 20:50|NivelCobertura=Comuna|UbicacionCobertura=alto del carmen]]></description>
+<pubDate>Sat, 05 Dec 2026 00:14:38 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|04-12-2026 19:11]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Atacama|Prioridad=Alta|Fecha=04-12-2026 19:11|NivelCobertura=Comuna|UbicacionCobertura=alto del carmen]]></description>
+<pubDate>Sat, 05 Dec 2026 00:14:38 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Se modifica Alerta Amarilla para las comunas de San Felipe y Panquehue por crecida]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida|03-12-2026 23:01]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Valparaíso|Prioridad=Media|Fecha=03-12-2026 23:01|NivelCobertura=Comuna|UbicacionCobertura=los andes,quillota,limache,concon]]></description>
-<pubDate>Fri, 04 Dec 2026 17:27:53 GMT</pubDate>
+<guid isPermaLink="false"><![CDATA[Se modifica Alerta Amarilla para las comunas de San Felipe y Panquehue por crecida|04-12-2026 18:31]]></guid>
+<description><![CDATA[Accion=Se modifica|Tipo=Amarilla|Region=Valparaíso|Prioridad=Media|Fecha=04-12-2026 18:31|NivelCobertura=Comuna|UbicacionCobertura=san felipe]]></description>
+<pubDate>Sat, 05 Dec 2026 00:14:38 GMT</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde|03-12-2026 15:10]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=Roja|Region=No identificada|Prioridad=Alta|Fecha=03-12-2026 15:10|NivelCobertura=No identificada|UbicacionCobertura=]]></description>
-<pubDate>Fri, 04 Dec 2026 17:27:53 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde|02-12-2026 19:35]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Coquimbo|Prioridad=Alta|Fecha=02-12-2026 19:35|NivelCobertura=Comuna|UbicacionCobertura=monte patria,rio hurtado,salamanca,illapel,vicuna,ovalle]]></description>
-<pubDate>Fri, 04 Dec 2026 17:27:53 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-la-araucania-por-calor-intenso-2026-12-02-17-24-35</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso|02-12-2026 17:22]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=La Araucanía|Prioridad=Media|Fecha=02-12-2026 17:22|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
-<pubDate>Fri, 04 Dec 2026 17:27:53 GMT</pubDate>
+<title><![CDATA[Se modifica Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-collipulli-lonquimay-curacautin-cunco-melipeuco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-04-12-39-24</link>
+<guid isPermaLink="false"><![CDATA[Se modifica Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas|04-12-2026 18:17]]></guid>
+<description><![CDATA[Accion=Se modifica|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=04-12-2026 18:17|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
+<pubDate>Sat, 05 Dec 2026 00:14:38 GMT</pubDate>
 </item>
 
 </channel>
