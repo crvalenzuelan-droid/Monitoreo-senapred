@@ -18,9 +18,17 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por incendio forestal
+Se cancela Alerta Roja y declara Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal
 
-04-12-2026 22:00
+05-12-2026 12:53
+
+Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
+
+05-12-2026 12:37
+
+Monitoreo Alerta Temprana Preventiva a para la Región de La Araucanía por tormentas eléctricas
+
+05-12-2026 09:15
 
 Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas
 
@@ -38,17 +46,9 @@ Se modifica Alerta Amarilla para las comunas de San Felipe y Panquehue por creci
 
 04-12-2026 18:31
 
-Se modifica Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas
-
-04-12-2026 18:17
-
 Se modifica Alerta Temprana Preventiva para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay Llay, Catemu y Santa María por crecida
 
 04-12-2026 17:43
-
-Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
-
-04-12-2026 17:23
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
