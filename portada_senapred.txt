@@ -18,13 +18,13 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Amarilla para la comuna de Pencahue por incendio forestal
+
+05-12-2026 21:35
+
 Monitoreo Alerta Roja para la comuna de Paine por incendio forestal
 
-05-12-2026 17:29
-
-Monitoreo Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal
-
-05-12-2026 15:51
+05-12-2026 20:59
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 

@@ -1,29 +1,29 @@
 [
   {
-    "id_alerta": "Monitoreo Alerta Roja para la comuna de Paine por incendio forestal|05-12-2026 17:29",
+    "id_alerta": "Se declara Alerta Amarilla para la comuna de Pencahue por incendio forestal|05-12-2026 21:35",
+    "accion": "Se declara",
+    "tipo": "Amarilla",
+    "prioridad": "Media",
+    "region": "No identificada",
+    "nivel_cobertura": "No identificada",
+    "ubicacion_cobertura": "",
+    "fecha_senapred": "05-12-2026 21:35",
+    "titulo": "Se declara Alerta Amarilla para la comuna de Pencahue por incendio forestal",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-05-21-37-13",
+    "detalle": "En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Maule, la Dirección Regional de SENAPRED declara Alerta Amarilla para la comuna de Pencahue por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\n\n\n\n\nCon la declaración de la Alerta Amarilla, se alistarán escalonadamente los recursos necesarios, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres; para intervenir de acuerdo a la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente."
+  },
+  {
+    "id_alerta": "Monitoreo Alerta Roja para la comuna de Paine por incendio forestal|05-12-2026 20:59",
     "accion": "Monitoreo",
     "tipo": "Roja",
     "prioridad": "Alta",
     "region": "Metropolitana",
     "nivel_cobertura": "Comuna",
     "ubicacion_cobertura": "paine",
-    "fecha_senapred": "05-12-2026 17:29",
+    "fecha_senapred": "05-12-2026 20:59",
     "titulo": "Monitoreo Alerta Roja para la comuna de Paine por incendio forestal",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-paine-por-incendio-forestal-2026-12-05-16-19-38",
-    "detalle": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Paine, se informa el siguiente detalle:\n\n\n\n\nNombre del incendio\n\n\t\n\nLomas del Águila\n\n\n\n\nSuperficie\n\n\t\n\n5.0 ha.\n\n\n\n\nEstado\n\n\t\n\nEn combate\n\n\n\n\nObservaciones\n\n\t\n\nEl incendio se desarrolla cercano a sectores habitados. Al momento, no se registran personas lesionadas ni daños a infraestructura.\n\n\n\n\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la Comuna de Paine, por incendio forestal, que se encuentra vigente desde el 05 de diciembre de 2026.\n\nSe declara Alerta Roja para la comuna de Paine por incendio forestal\n\n05-12-2026 16:19"
-  },
-  {
-    "id_alerta": "Monitoreo Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal|05-12-2026 15:51",
-    "accion": "Monitoreo",
-    "tipo": "Amarilla",
-    "prioridad": "Media",
-    "region": "Atacama",
-    "nivel_cobertura": "Comuna",
-    "ubicacion_cobertura": "alto del carmen",
-    "fecha_senapred": "05-12-2026 15:51",
-    "titulo": "Monitoreo Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-incendio-forestal-2026-12-04-19-00-56",
-    "detalle": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Alto del Carmen se informa el siguiente detalle:\n\n\n\n\nNombre del incendio\n\n\t\n\nCrucecita Alta\n\n\n\n\nSuperficie\n\n\t\n\n14.7\n\n\n\n\nEstado\n\n\t\n\nEn combate\n\n\n\n\nObservaciones\n\n\t\n\nEl incendio se desarrolla cercano a sectores habitados, con propagación significativa y potencial crecimiento.\n\n\n\n\nAfectación\n\n\t\n\n1 bodega particular destruida y 1 vivienda con daño menor.\n\n\n\n\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Atacama, la Dirección Regional de SENAPRED mantiene la Alerta Amarilla para la Comuna de Alto del Carmen, por incendio forestal, que se encuentra vigente desde el 05 de diciembre de 2026.\n\nSe cancela Alerta Roja y declara Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal\n\n05-12-2026 12:53\n\nMonitoreo Alerta Roja para la comuna de Alto del Carmen por incendio forestal\n\n04-12-2026 22:00\n\nMonitoreo Alerta Roja para la comuna de Alto del Carmen, por incendio forestal\n\n04-12-2026 20:50\n\nMonitoreo Alerta Roja para la comuna de Alto del Carmen por incendio forestal\n\n04-12-2026 19:35\n\nSe declara Alerta Roja para la comuna de Alto del Carmen por incendio forestal\n\n04-12-2026 18:55"
+    "detalle": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Paine, se informa el siguiente detalle:\n\nNombre del incendio\n\n\t\n\nLomas del Águila\n\n\n\n\nSuperficie\n\n\t\n\n8 ha\n\n\n\n\nEstado\n\n\t\n\nEn combate\n\n\n\n\nObservaciones\n\n\t\n\nEl incendio se desarrolla cercano a sectores habitados.\n\n\n\n\nRecursos\n\n\t\n\nBomberos de Paine, además durante esta noche y madrugada del 06 de diciembre, CONAF ha dispuesto 2 brigadas nocturnas y 1 camión aljibe.\n\nA partir de las 8:00 horas del 06 de diciembre trabajarán en el lugar: 1 Puesto de mando, 2 técnicos, 4 brigadas, 1 Camión Cisterna y ambulancia ACHS en forma preventiva\n\n\n\n\nCabe señalar que al momento no se registran personas lesionadas ni daños a infraestructura.\n\n\n\n\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Paine, por incendio forestal, que se encuentra vigente desde el 05 de diciembre de 2026.\n\nMonitoreo Alerta Roja para la comuna de Paine por incendio forestal\n\n05-12-2026 17:29\n\nSe declara Alerta Roja para la comuna de Paine por incendio forestal\n\n05-12-2026 16:19"
   },
   {
     "id_alerta": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde|05-12-2026 12:37",
