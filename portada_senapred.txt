@@ -18,17 +18,21 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la provincia de Isla de Pascua por precipitaciones
+
+06-12-2026 14:37
+
+Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas
+
+06-12-2026 14:16
+
 Monitoreo Alerta Amarilla para la comuna de Pencahue por incendio forestal
 
-06-12-2026 02:31
+06-12-2026 13:13
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 05-12-2026 12:37
-
-Monitoreo Alerta Temprana Preventiva a para la Región de La Araucanía por tormentas eléctricas
-
-05-12-2026 09:15
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
