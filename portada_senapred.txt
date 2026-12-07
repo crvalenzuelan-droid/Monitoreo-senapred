@@ -18,13 +18,25 @@ Limpiar Filtros
 <<
 >>
 
+Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico
+
+07-12-2026 15:46
+
+Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
+
+07-12-2026 11:24
+
+Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+07-12-2026 11:20
+
+Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas
+
+07-12-2026 10:52
+
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas
 
 07-12-2026 08:41
-
-Se declara Alerta Temprana Preventiva para la provincia de Isla de Pascua por precipitaciones
-
-06-12-2026 14:37
 
 Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas
 
