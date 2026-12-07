@@ -26,10 +26,6 @@ Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comun
 
 06-12-2026 14:16
 
-Monitoreo Alerta Amarilla para la comuna de Pencahue por incendio forestal
-
-06-12-2026 13:13
-
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 05-12-2026 12:37
