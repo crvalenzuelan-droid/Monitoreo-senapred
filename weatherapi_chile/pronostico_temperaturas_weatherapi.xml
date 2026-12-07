@@ -4,133 +4,133 @@
 <link>https://www.weatherapi.com/</link>
 <description>Pronóstico diario de temperaturas y UV por región de Chile</description>
 <language>es-cl</language>
-<lastBuildDate>Sun, 06 Dec 2026 11:13:47 -0300</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:27:21 -0300</lastBuildDate>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Arica y Parinacota | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Arica y Parinacota | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Arica y Parinacota]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Arica y Parinacota|CiudadReferencia=Arica|TemperaturaActual=25.0|TemperaturaMinima=22.1|TemperaturaMaxima=25.8|SensacionTermica=26.1|Humedad=68.0|VientoMaximo=20.9|ProbabilidadLluvia=10|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.5|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Arica y Parinacota]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Arica y Parinacota|CiudadReferencia=Arica|TemperaturaActual=23.0|TemperaturaMinima=22.0|TemperaturaMaxima=25.7|SensacionTermica=24.9|Humedad=79.0|VientoMaximo=20.9|ProbabilidadLluvia=20|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.2|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Tarapacá | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Tarapacá | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Tarapacá]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Tarapacá|CiudadReferencia=Iquique|TemperaturaActual=25.9|TemperaturaMinima=20.1|TemperaturaMaxima=27.3|SensacionTermica=26.7|Humedad=58.0|VientoMaximo=15.1|ProbabilidadLluvia=7|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.4|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Tarapacá]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Tarapacá|CiudadReferencia=Iquique|TemperaturaActual=21.2|TemperaturaMinima=19.5|TemperaturaMaxima=27.2|SensacionTermica=22.2|Humedad=76.0|VientoMaximo=15.1|ProbabilidadLluvia=8|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.4|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Antofagasta | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Antofagasta | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Antofagasta]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Antofagasta|CiudadReferencia=Antofagasta|TemperaturaActual=26.1|TemperaturaMinima=17.0|TemperaturaMaxima=28.1|SensacionTermica=26.0|Humedad=45.0|VientoMaximo=21.6|ProbabilidadLluvia=5|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=15.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Antofagasta]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Antofagasta|CiudadReferencia=Antofagasta|TemperaturaActual=19.4|TemperaturaMinima=17.4|TemperaturaMaxima=27.0|SensacionTermica=21.0|Humedad=77.0|VientoMaximo=22.0|ProbabilidadLluvia=6|Condicion=Soleado|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.8|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Atacama | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Atacama | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Atacama]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Atacama|CiudadReferencia=Copiapó|TemperaturaActual=23.7|TemperaturaMinima=15.9|TemperaturaMaxima=27.5|SensacionTermica=23.3|Humedad=54.0|VientoMaximo=16.9|ProbabilidadLluvia=4|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.9|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Atacama]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Atacama|CiudadReferencia=Copiapó|TemperaturaActual=17.4|TemperaturaMinima=15.5|TemperaturaMaxima=26.4|SensacionTermica=18.1|Humedad=81.0|VientoMaximo=14.8|ProbabilidadLluvia=6|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Coquimbo | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Coquimbo | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Coquimbo]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Coquimbo|CiudadReferencia=La Serena|TemperaturaActual=22.7|TemperaturaMinima=16.3|TemperaturaMaxima=23.8|SensacionTermica=22.0|Humedad=58.0|VientoMaximo=15.1|ProbabilidadLluvia=6|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=14.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Coquimbo]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Coquimbo|CiudadReferencia=La Serena|TemperaturaActual=18.2|TemperaturaMinima=16.6|TemperaturaMaxima=23.6|SensacionTermica=18.9|Humedad=79.0|VientoMaximo=13.3|ProbabilidadLluvia=9|Condicion=Soleado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Valparaíso | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Valparaíso | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Valparaíso]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Valparaíso|CiudadReferencia=Valparaíso|TemperaturaActual=21.4|TemperaturaMinima=12.6|TemperaturaMaxima=23.3|SensacionTermica=20.8|Humedad=59.0|VientoMaximo=19.1|ProbabilidadLluvia=11|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Valparaíso]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Valparaíso|CiudadReferencia=Valparaíso|TemperaturaActual=16.1|TemperaturaMinima=12.3|TemperaturaMaxima=21.9|SensacionTermica=16.4|Humedad=76.0|VientoMaximo=17.6|ProbabilidadLluvia=7|Condicion=Soleado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.7|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Metropolitana | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Metropolitana | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Metropolitana]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Metropolitana|CiudadReferencia=Santiago|TemperaturaActual=21.7|TemperaturaMinima=14.0|TemperaturaMaxima=27.3|SensacionTermica=21.2|Humedad=51.0|VientoMaximo=16.2|ProbabilidadLluvia=7|Condicion=Soleado|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.4|HoraUVMaximo=13:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Metropolitana]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Metropolitana|CiudadReferencia=Santiago|TemperaturaActual=16.7|TemperaturaMinima=14.3|TemperaturaMaxima=27.4|SensacionTermica=16.3|Humedad=67.0|VientoMaximo=15.1|ProbabilidadLluvia=6|Condicion=Parcialmente nublado|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.7|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | O´Higgins | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | O´Higgins | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|O´Higgins]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=O´Higgins|CiudadReferencia=Rancagua|TemperaturaActual=19.9|TemperaturaMinima=12.0|TemperaturaMaxima=25.5|SensacionTermica=19.6|Humedad=64.0|VientoMaximo=10.8|ProbabilidadLluvia=13|Condicion=Parcialmente nublado|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.8|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|O´Higgins]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=O´Higgins|CiudadReferencia=Rancagua|TemperaturaActual=14.7|TemperaturaMinima=12.6|TemperaturaMaxima=25.0|SensacionTermica=14.8|Humedad=81.0|VientoMaximo=12.6|ProbabilidadLluvia=38|Condicion=Nublado|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Maule | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Maule | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Maule]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Maule|CiudadReferencia=Talca|TemperaturaActual=22.1|TemperaturaMinima=14.3|TemperaturaMaxima=27.3|SensacionTermica=21.5|Humedad=51.0|VientoMaximo=16.6|ProbabilidadLluvia=11|Condicion=Nublado|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.1|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Maule]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Maule|CiudadReferencia=Talca|TemperaturaActual=15.2|TemperaturaMinima=13.6|TemperaturaMaxima=26.7|SensacionTermica=14.9|Humedad=82.0|VientoMaximo=20.5|ProbabilidadLluvia=61|Condicion=Nublado|UVHoraReporte=0.3|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.9|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Ñuble | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Ñuble | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Ñuble]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Ñuble|CiudadReferencia=Chillán|TemperaturaActual=20.7|TemperaturaMinima=12.8|TemperaturaMaxima=25.3|SensacionTermica=18.9|Humedad=52.0|VientoMaximo=18.0|ProbabilidadLluvia=10|Condicion=Cubierto|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.4|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Ñuble]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Ñuble|CiudadReferencia=Chillán|TemperaturaActual=14.6|TemperaturaMinima=12.7|TemperaturaMaxima=24.5|SensacionTermica=14.8|Humedad=85.0|VientoMaximo=17.6|ProbabilidadLluvia=57|Condicion=Cubierto|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Biobío | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Biobío | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Biobío]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Biobío|CiudadReferencia=Concepción|TemperaturaActual=18.7|TemperaturaMinima=13.5|TemperaturaMaxima=20.4|SensacionTermica=16.8|Humedad=64.0|VientoMaximo=14.4|ProbabilidadLluvia=66|Condicion=Cubierto|UVHoraReporte=0.4|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.2|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Biobío]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Biobío|CiudadReferencia=Concepción|TemperaturaActual=14.6|TemperaturaMinima=11.3|TemperaturaMaxima=20.3|SensacionTermica=15.0|Humedad=88.0|VientoMaximo=15.8|ProbabilidadLluvia=63|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.9|HoraUVMaximo=13:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | La Araucanía | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | La Araucanía | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|La Araucanía]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=La Araucanía|CiudadReferencia=Temuco|TemperaturaActual=19.2|TemperaturaMinima=12.5|TemperaturaMaxima=21.5|SensacionTermica=17.3|Humedad=64.0|VientoMaximo=13.7|ProbabilidadLluvia=56|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.1|HoraUVMaximo=13:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|La Araucanía]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=La Araucanía|CiudadReferencia=Temuco|TemperaturaActual=14.7|TemperaturaMinima=13.1|TemperaturaMaxima=22.7|SensacionTermica=14.7|Humedad=87.0|VientoMaximo=11.9|ProbabilidadLluvia=55|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=13.0|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Los Ríos | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Los Ríos | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Los Ríos]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Los Ríos|CiudadReferencia=Valdivia|TemperaturaActual=18.6|TemperaturaMinima=12.2|TemperaturaMaxima=19.6|SensacionTermica=17.0|Humedad=66.0|VientoMaximo=14.4|ProbabilidadLluvia=64|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.3|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.5|HoraUVMaximo=13:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Los Ríos]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Los Ríos|CiudadReferencia=Valdivia|TemperaturaActual=15.0|TemperaturaMinima=13.1|TemperaturaMaxima=19.7|SensacionTermica=15.3|Humedad=91.0|VientoMaximo=14.8|ProbabilidadLluvia=77|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.5|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=12.6|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Los Lagos | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Los Lagos | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Los Lagos]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Los Lagos|CiudadReferencia=Puerto Montt|TemperaturaActual=19.3|TemperaturaMinima=13.8|TemperaturaMaxima=21.1|SensacionTermica=17.7|Humedad=64.0|VientoMaximo=12.2|ProbabilidadLluvia=70|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=8.4|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Los Lagos]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Los Lagos|CiudadReferencia=Puerto Montt|TemperaturaActual=15.2|TemperaturaMinima=12.9|TemperaturaMaxima=17.9|SensacionTermica=14.1|Humedad=86.0|VientoMaximo=12.6|ProbabilidadLluvia=88|Condicion=Chubasco ligero|UVHoraReporte=0.6|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Aysén | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Aysén | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Aysén]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Aysén|CiudadReferencia=Coyhaique|TemperaturaActual=16.9|TemperaturaMinima=10.8|TemperaturaMaxima=20.5|SensacionTermica=12.7|Humedad=54.0|VientoMaximo=21.2|ProbabilidadLluvia=9|Condicion=Nublado|UVHoraReporte=0.7|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=11.2|HoraUVMaximo=14:00|CategoriaUVMaximo=Extremo]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Aysén]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Aysén|CiudadReferencia=Coyhaique|TemperaturaActual=11.8|TemperaturaMinima=10.2|TemperaturaMaxima=15.1|SensacionTermica=11.8|Humedad=95.0|VientoMaximo=6.5|ProbabilidadLluvia=88|Condicion=Llovizna ligera|UVHoraReporte=0.2|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=6.9|HoraUVMaximo=12:00|CategoriaUVMaximo=Alto]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 
 <item>
-<title><![CDATA[Pronóstico Temperaturas | Magallanes | 06-12-2026]]></title>
+<title><![CDATA[Pronóstico Temperaturas | Magallanes | 07-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|06-12-2026|Magallanes]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=06-12-2026|Region=Magallanes|CiudadReferencia=Punta Arenas|TemperaturaActual=9.1|TemperaturaMinima=5.7|TemperaturaMaxima=10.9|SensacionTermica=5.2|Humedad=49.0|VientoMaximo=36.4|ProbabilidadLluvia=20|Condicion=Lluvia irregular en las cercanías|UVHoraReporte=0.9|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=7.4|HoraUVMaximo=14:00|CategoriaUVMaximo=Alto]]></description>
-<pubDate>Sun, 06 Dec 2026 11:13:47 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[TEMP-WEATHERAPI|07-12-2026|Magallanes]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=07-12-2026|Region=Magallanes|CiudadReferencia=Punta Arenas|TemperaturaActual=7.1|TemperaturaMinima=3.2|TemperaturaMaxima=13.7|SensacionTermica=6.1|Humedad=62.0|VientoMaximo=13.0|ProbabilidadLluvia=6|Condicion=Soleado|UVHoraReporte=1.0|HoraReporteUV=08:00|CategoriaUVHora=Bajo|UVMaximo=8.3|HoraUVMaximo=14:00|CategoriaUVMaximo=Muy Alto]]></description>
+<pubDate>Mon, 07 Dec 2026 08:27:21 -0300</pubDate>
 </item>
 </channel></rss>
