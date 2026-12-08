@@ -42,10 +42,6 @@ Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento me
 
 07-12-2026 11:20
 
-Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas
-
-07-12-2026 08:41
-
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 05-12-2026 12:37
