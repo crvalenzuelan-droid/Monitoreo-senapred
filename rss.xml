@@ -5,14 +5,38 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Mon, 07 Dec 2026 19:07:25 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 03:13:16 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|07-12-2026 20:23]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Atacama|Prioridad=Alta|Fecha=07-12-2026 20:23|NivelCobertura=Comuna|UbicacionCobertura=alto del carmen]]></description>
+<pubDate>Tue, 08 Dec 2026 03:13:16 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Se declara Alerta Amarilla para las provincias de Antofagasta y Tocopilla por calor intenso]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-antofagasta-y-tocopilla-por-calor-intenso-2026-12-07-17-10-55</link>
+<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para las provincias de Antofagasta y Tocopilla por calor intenso|07-12-2026 17:08]]></guid>
+<description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=Antofagasta|Prioridad=Media|Fecha=07-12-2026 17:08|NivelCobertura=Provincia|UbicacionCobertura=antofagasta,tocopilla]]></description>
+<pubDate>Tue, 08 Dec 2026 03:13:16 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida|07-12-2026 16:34]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Atacama|Prioridad=Media|Fecha=07-12-2026 16:34|NivelCobertura=Comuna|UbicacionCobertura=vallenar,freirina,huasco]]></description>
+<pubDate>Tue, 08 Dec 2026 03:13:16 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38</link>
 <guid isPermaLink="false"><![CDATA[Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico|07-12-2026 15:46]]></guid>
 <description><![CDATA[Accion=Se modifica|Tipo=ATP|Region=Valparaíso|Prioridad=Baja|Fecha=07-12-2026 15:46|NivelCobertura=Provincia|UbicacionCobertura=isla de pascua]]></description>
-<pubDate>Mon, 07 Dec 2026 19:07:25 GMT</pubDate>
+<pubDate>Tue, 08 Dec 2026 03:13:16 GMT</pubDate>
 </item>
 
 <item>
@@ -20,31 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas|07-12-2026 11:24]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=07-12-2026 11:24|NivelCobertura=Provincia|UbicacionCobertura=ultima esperanza]]></description>
-<pubDate>Mon, 07 Dec 2026 19:07:25 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|07-12-2026 11:20]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=07-12-2026 11:20|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
-<pubDate>Mon, 07 Dec 2026 19:07:25 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-07-10-54-12</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas|07-12-2026 10:52]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Los Ríos|Prioridad=Baja|Fecha=07-12-2026 10:52|NivelCobertura=Región|UbicacionCobertura=Los Ríos]]></description>
-<pubDate>Mon, 07 Dec 2026 19:07:25 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2026-12-07-08-42-07</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas|07-12-2026 08:41]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=07-12-2026 08:41|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
-<pubDate>Mon, 07 Dec 2026 19:07:25 GMT</pubDate>
+<pubDate>Tue, 08 Dec 2026 03:13:16 GMT</pubDate>
 </item>
 
 </channel>
