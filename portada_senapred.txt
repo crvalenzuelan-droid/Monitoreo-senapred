@@ -42,10 +42,6 @@ Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por cr
 
 07-12-2026 16:34
 
-Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico
-
-07-12-2026 15:46
-
 Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
 
 07-12-2026 11:24
