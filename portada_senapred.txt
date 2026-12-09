@@ -18,6 +18,18 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas
+
+08-12-2026 18:43
+
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+08-12-2026 17:06
+
+Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico
+
+08-12-2026 14:48
+
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 07-12-2026 20:23
@@ -37,10 +49,6 @@ Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pa
 Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
 
 07-12-2026 11:24
-
-Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-07-12-2026 11:20
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 

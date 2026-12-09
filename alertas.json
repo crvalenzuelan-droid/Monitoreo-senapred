@@ -1,5 +1,44 @@
 [
   {
+    "id_alerta": "Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas|08-12-2026 18:43",
+    "accion": "Se declara",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "La Araucanía",
+    "nivel_cobertura": "Comuna",
+    "ubicacion_cobertura": "villarrica,curarrehue,pucon",
+    "fecha_senapred": "08-12-2026 18:43",
+    "titulo": "Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-collipulli-curacautin-lonquimay-melipeuco-cunco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-08-18-45-44",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A670\n\n\t\n\nProbables tormentas eléctricas en cordillera de la región.\n\n\t\n\n09-12\n\n\t\n\n09-12\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía declara Alerta Temprana Preventiva por tormentas eléctricas para las Comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue, vigente desde hoy y hasta que las condiciones así lo ameriten.\n\n\n\n\nLa declaración de esta alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) con el fin de actuar oportunamente frente a eventuales situaciones de emergencia. \n\n\n\n\nSENAPRED recomienda a la población evitar la proximidad a maquinarias, cercas o rejas de metal, alambrados y líneas eléctricas y/o de telefonía; y no utilizar equipos radiales, aparatos GPS, teléfonos fijos o móviles durante tormentas eléctricas."
+  },
+  {
+    "id_alerta": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|08-12-2026 17:06",
+    "accion": "Monitoreo",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "Los Lagos",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "Los Lagos",
+    "fecha_senapred": "08-12-2026 17:06",
+    "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Los Lagos:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A670\n\n\t\n\nProbables Tormentas Eléctricas en zonas de la región.\n\n\t\n\n09-12\n\n\t\n\n09-12\n\n\t\n\nAbrir aquí\n\n\n\n\nAdicionalmente, la DMC ha cancelado el siguiente alertamiento meteorológico, debido al debilitamiento de las condiciones meteorológicas que lo originaron:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nEnlace\n\n\n\n\nAviso A663\n\n\t\n\nProbables tormentas eléctricas en valle, precordillera, cordillera, Chiloé, litoral interior y cordillera austral.\n\n\t\n\nAbrir aquí\n\n\n\n\nAsimismo, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las condiciones estimadas entre hoy martes 08 y el jueves 10 de diciembre son las siguientes:\n\n\n\n\n•                    Precipitaciones: entre 2 y 20 mm.\n\n•                    Isoterma 0: entre 2.100 y 2.400 m.s.n.m.\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Los Lagos mantiene Alerta Temprana Preventiva regional por evento meteorológico, que se mantiene vigente desde el 07 de diciembre y hasta que las condiciones así lo ameriten.\n\n\n\n\nEsta alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.\n\nSe declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico\n\n07-12-2026 11:20"
+  },
+  {
+    "id_alerta": "Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico|08-12-2026 14:48",
+    "accion": "Se declara",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "Atacama",
+    "nivel_cobertura": "Comuna",
+    "ubicacion_cobertura": "diego de almagro,tierra amarilla,alto del carmen,vallenar,copiapo",
+    "fecha_senapred": "08-12-2026 14:48",
+    "titulo": "Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A667\n\n\t\n\nProbables tormenta eléctricas asociadas con chubascos aislados en sectores de precordillera y cordillera de la región.\n\n\t\n\n10-12\n\n\t\n\n12-12\n\n\t\n\nAbrir Aquí\n\n\n\n\nAviso A668\n\n\t\n\nNevadas normales a moderadas con probabilidad de ventiscas en sector cordillerano de la región.\n\n\t\n\n11-12\n\n\t\n\n12-12\n\n\t\n\nAbrir Aquí\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama declara Alerta Temprana Preventiva por evento meteorológico para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen, vigente desde hoy y hasta que las condiciones así lo ameriten.\n\n\n\n\nLa declaración de esta alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) con el fin de actuar oportunamente frente a eventuales situaciones de emergencia."
+  },
+  {
     "id_alerta": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|07-12-2026 20:23",
     "accion": "Monitoreo",
     "tipo": "Roja",
@@ -24,44 +63,5 @@
     "titulo": "Se declara Alerta Amarilla para las provincias de Antofagasta y Tocopilla por calor intenso",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-antofagasta-y-tocopilla-por-calor-intenso-2026-12-07-17-10-55",
     "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A666\n\n\t\n\nEvento de altas temperaturas en zonas del litoral y pampa (entre 27 y 36°C).\n\n\t\n\n08-12\n\n\t\n\n10-12\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED Antofagasta declara Alerta Amarilla por calor intenso para las provincias de Antofagasta y Tocopilla, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\nCon la declaración de esta alerta se alistarán escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de minimizar los efectos negativos en las personas, sus bienes y el medio ambiente.\n\nEl SENAPRED recomienda a la población protegerse y extremar las precauciones ante los riesgos derivados del calor intenso, con especial atención a la población más vulnerable, quienes deben limitar su exposición al sol y mantener su hidratación. Además, se aconseja estar informado a través de los medios de comunicación respecto del pronóstico del tiempo."
-  },
-  {
-    "id_alerta": "Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida|07-12-2026 16:34",
-    "accion": "Monitoreo",
-    "tipo": "Amarilla",
-    "prioridad": "Media",
-    "region": "Atacama",
-    "nivel_cobertura": "Comuna",
-    "ubicacion_cobertura": "vallenar,freirina,huasco",
-    "fecha_senapred": "07-12-2026 16:34",
-    "titulo": "Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA) Atacama, indica por medio de sus estaciones fluviométrica, estación “Río Huasco en El Maitén” ubicada aguas arriba permanece en umbral azul, y la estación “Río Huasco en Santa Juana”, ubicada aguas abajo se encuentra en umbral verde, observándose una tendencia al alza.\n\nCabe señalar que, esta condición genera un aumento del caudal circulante hacia los sectores ubicados aguas abajo del embalse, y eventuales crecidas en el cauce del río Huasco en las comunas de Huasco, Freirina y Vallenar\n\nAdicionalmente, se reporta un socavón en el camino interior del sector de Imperial Bajo de la comuna de Vallenar, producto del caudal del río Huasco, manteniendo el transito con precaución, existiendo una vía habilitada para el desplazamiento.\n\nEn consideración a estos antecedentes y la Dirección Regional del SENAPRED mantiene la Alerta Amarilla por crecida para las comunas de Huasco, Freirina y Vallenar, que se encuentra vigente a desde el 14 de noviembre y hasta que las condiciones del evento así lo ameriten.\n\nCon esta alerta se mantendrán alistados escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de minimizar los efectos negativos en las personas, sus bienes y el medio ambiente.\n\nProducto de este evento, se mantienen desplegados los distintos equipos municipales en terreno, para evaluar oportunamente las necesidades locales en cada comuna. Manteniendo el monitoreo de los sectores vulnerables y condiciones asociadas.\n\nMonitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida\n\n18-11-2026 13:00\n\nMonitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida\n\n15-11-2026 22:37\n\nSe declara Alerta Amarilla para las Comunas de Huasco, Freirina y Vallenar por crecida\n\n14-11-2026 21:33"
-  },
-  {
-    "id_alerta": "Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico|07-12-2026 15:46",
-    "accion": "Se modifica",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Valparaíso",
-    "nivel_cobertura": "Provincia",
-    "ubicacion_cobertura": "isla de pascua",
-    "fecha_senapred": "07-12-2026 15:46",
-    "titulo": "Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para Isla de Pascua en la Región de Valparaíso.\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA207-1\n\n\t\n\nPrecipitaciones moderadas a fuertes (entre 60 y 70 mm) en Isla de Pascua.\n\n\t\n\n08-12\n\n\t\n\n08-12\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A665\n\n\t\n\nViento normal a moderado (entre 25 y 40 con rachas de 60 Km/h) en Isla de Pascua.\n\n\t\n\n08-12\n\n\t\n\n08-12\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua a evento meteorológico, vigente desde el 06 de diciembre y hasta que las condiciones así lo ameriten.\n\nLa modificación de esta alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.\n\nSe declara Alerta Temprana Preventiva para la provincia de Isla de Pascua por precipitaciones\n\n06-12-2026 14:37"
-  },
-  {
-    "id_alerta": "Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas|07-12-2026 11:24",
-    "accion": "Se declara",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Magallanes",
-    "nivel_cobertura": "Provincia",
-    "ubicacion_cobertura": "ultima esperanza",
-    "fecha_senapred": "07-12-2026 11:24",
-    "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A664\n\n\t\n\nProbables tormentas eléctricas en zona cordillera austral norte, insular norte y pampa patagónica norte.\n\n\t\n\n08-12\n\n\t\n\n09-12\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes declara Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Última Esperanza, vigente desde hoy y hasta que las condiciones así lo ameriten.\n\nLa declaración de esta alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) con el fin de actuar oportunamente frente a eventuales situaciones de emergencia."
   }
 ]
