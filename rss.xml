@@ -5,46 +5,46 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Thu, 10 Dec 2026 15:24:02 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 19:00:14 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico|10-12-2026 14:50]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Valparaíso|Prioridad=Baja|Fecha=10-12-2026 14:50|NivelCobertura=Región|UbicacionCobertura=Valparaíso]]></description>
+<pubDate>Thu, 10 Dec 2026 19:00:14 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-09-14-43-09</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico|10-12-2026 14:07]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Biobío|Prioridad=Baja|Fecha=10-12-2026 14:07|NivelCobertura=Región|UbicacionCobertura=Biobío]]></description>
+<pubDate>Thu, 10 Dec 2026 19:00:14 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-09-14-05-43</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico|10-12-2026 13:40]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Maule|Prioridad=Baja|Fecha=10-12-2026 13:40|NivelCobertura=Región|UbicacionCobertura=Maule]]></description>
+<pubDate>Thu, 10 Dec 2026 19:00:14 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|10-12-2026 13:20]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=10-12-2026 13:20|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
+<pubDate>Thu, 10 Dec 2026 19:00:14 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Provincia de Última Esperanza por tormentas eléctricas]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Provincia de Última Esperanza por tormentas eléctricas|10-12-2026 11:49]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=10-12-2026 11:49|NivelCobertura=Provincia|UbicacionCobertura=ultima esperanza]]></description>
-<pubDate>Thu, 10 Dec 2026 15:24:02 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-09-14-43-09</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico|10-12-2026 09:24]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Biobío|Prioridad=Baja|Fecha=10-12-2026 09:24|NivelCobertura=Región|UbicacionCobertura=Biobío]]></description>
-<pubDate>Thu, 10 Dec 2026 15:24:02 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|10-12-2026 09:03]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=10-12-2026 09:03|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
-<pubDate>Thu, 10 Dec 2026 15:24:02 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-12-09-19-47-44</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico|09-12-2026 19:45]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=O´Higgins|Prioridad=Baja|Fecha=09-12-2026 19:45|NivelCobertura=Región|UbicacionCobertura=O´Higgins]]></description>
-<pubDate>Thu, 10 Dec 2026 15:24:02 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico|09-12-2026 19:38]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Valparaíso|Prioridad=Baja|Fecha=09-12-2026 19:38|NivelCobertura=Región|UbicacionCobertura=Valparaíso]]></description>
-<pubDate>Thu, 10 Dec 2026 15:24:02 GMT</pubDate>
+<pubDate>Thu, 10 Dec 2026 19:00:14 GMT</pubDate>
 </item>
 
 </channel>
