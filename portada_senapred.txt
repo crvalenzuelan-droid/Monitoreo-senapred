@@ -18,17 +18,61 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas
+Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico
 
-08-12-2026 18:43
+09-12-2026 19:45
+
+Se declara Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico
+
+09-12-2026 19:38
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
-08-12-2026 17:06
+09-12-2026 19:23
 
-Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico
+Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas
 
-08-12-2026 14:48
+09-12-2026 19:04
+
+Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
+
+09-12-2026 18:56
+
+Se declara Alerta Temprana Preventiva para la Región Metropolitana por evento meteorológico
+
+09-12-2026 16:46
+
+Se declara Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico
+
+09-12-2026 16:30
+
+Se declara Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico
+
+09-12-2026 16:07
+
+Se declara Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico
+
+09-12-2026 14:40
+
+Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico
+
+09-12-2026 14:03
+
+Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico
+
+09-12-2026 14:00
+
+Se declara Alerta Temprana Preventiva para la Región de Antofagasta por viento
+
+09-12-2026 13:25
+
+Monitoreo Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
+
+09-12-2026 11:13
+
+Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas
+
+08-12-2026 18:43
 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
@@ -41,14 +85,6 @@ Se declara Alerta Amarilla para las provincias de Antofagasta y Tocopilla por ca
 Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida
 
 07-12-2026 16:34
-
-Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
-
-07-12-2026 11:24
-
-Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
-
-05-12-2026 12:37
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
