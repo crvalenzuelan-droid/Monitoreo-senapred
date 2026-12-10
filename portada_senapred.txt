@@ -18,6 +18,18 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la Provincia de Última Esperanza por tormentas eléctricas
+
+10-12-2026 11:49
+
+Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico
+
+10-12-2026 09:24
+
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+10-12-2026 09:03
+
 Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico
 
 09-12-2026 19:45
@@ -25,10 +37,6 @@ Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento me
 Se declara Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico
 
 09-12-2026 19:38
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-09-12-2026 19:23
 
 Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas
 
@@ -50,10 +58,6 @@ Se declara Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, 
 
 09-12-2026 16:07
 
-Se declara Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico
-
-09-12-2026 14:40
-
 Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico
 
 09-12-2026 14:03
@@ -65,10 +69,6 @@ Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copia
 Se declara Alerta Temprana Preventiva para la Región de Antofagasta por viento
 
 09-12-2026 13:25
-
-Monitoreo Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
-
-09-12-2026 11:13
 
 Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas
 
