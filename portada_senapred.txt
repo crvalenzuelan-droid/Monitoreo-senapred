@@ -18,21 +18,29 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo de Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
+
+11-12-2026 14:55
+
+Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico
+
+11-12-2026 14:25
+
+Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
+
+11-12-2026 14:00
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de Última Esperanza por tormentas eléctricas
+
+11-12-2026 13:20
+
 Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico
 
 11-12-2026 09:44
 
-Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
-
-10-12-2026 23:13
-
 Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay-Llay, Catemu, Santa María, San Felipe, Putaendo y Panquehue por crecida
 
 10-12-2026 23:07
-
-Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
-
-10-12-2026 20:58
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
@@ -58,10 +66,6 @@ Monitoreo Alerta Temprana Preventiva para la Región de O'Higgins por evento met
 
 10-12-2026 16:14
 
-Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico
-
-10-12-2026 16:10
-
 Monitoreo Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico
 
 10-12-2026 16:06
@@ -73,10 +77,6 @@ Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, L
 Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico
 
 10-12-2026 14:50
-
-Monitoreo Alerta Temprana Preventiva para la Provincia de Última Esperanza por tormentas eléctricas
-
-10-12-2026 11:49
 
 Se declara Alerta Temprana Preventiva para la Región de Antofagasta por viento
 
