@@ -18,13 +18,17 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico
+
+12-12-2026 13:48
+
+Se modifica cobertura Alerta Temprana Preventiva para la Región de Valparaíso, excepto la Provincia de Isla de Pascua y la comuna de Juan Fernández, por evento meteorológico
+
+12-12-2026 01:37
+
 Monitoreo Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico
 
 11-12-2026 18:34
-
-Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico
-
-11-12-2026 16:40
 
 Monitoreo Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico
 
@@ -69,10 +73,6 @@ Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Sa
 Se modifica cobertura Temprana Preventiva para las Provincias de Melipilla, Maipo y Talagante y las comunas de Cerrillos, Cerro Navia, Conchalí, El Bosque, Estación Central, Huechuraba, Independencia, La Cisterna, La Granja, La Pintana, Lo Espejo, Lo Prado, Macul, Maipú, Ñuñoa, Pedro Aguirre Cerda, Providencia, Pudahuel, Quilicura, Quinta Normal, Recoleta. Renca, San Joaquín, San Miguel, San Ramón, Santiago, Lampa y Tiltil por evento meteorológico
 
 10-12-2026 19:51
-
-Se modifica cobertura Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico
-
-10-12-2026 18:44
 
 Se declara Alerta Amarilla para las comunas de San José de Maipo, Puente Alto, Pirque, La Florida, Peñalolén, La Reina, Las Condes, Lo Barnechea, Vitacura y Colina por evento meteorológico
 

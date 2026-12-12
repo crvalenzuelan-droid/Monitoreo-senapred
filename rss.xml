@@ -5,22 +5,30 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:55:18 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 18:11:20 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico|12-12-2026 13:48]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Atacama|Prioridad=Baja|Fecha=12-12-2026 13:48|NivelCobertura=Comuna|UbicacionCobertura=diego de almagro,tierra amarilla,alto del carmen,vallenar,freirina,copiapo,huasco]]></description>
+<pubDate>Sat, 12 Dec 2026 18:11:20 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Se modifica cobertura Alerta Temprana Preventiva para la Región de Valparaíso, excepto la Provincia de Isla de Pascua y la comuna de Juan Fernández, por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50</link>
+<guid isPermaLink="false"><![CDATA[Se modifica cobertura Alerta Temprana Preventiva para la Región de Valparaíso, excepto la Provincia de Isla de Pascua y la comuna de Juan Fernández, por evento meteorológico|12-12-2026 01:37]]></guid>
+<description><![CDATA[Accion=Se modifica|Tipo=ATP|Region=Valparaíso|Prioridad=Baja|Fecha=12-12-2026 01:37|NivelCobertura=Región|UbicacionCobertura=Valparaíso]]></description>
+<pubDate>Sat, 12 Dec 2026 18:11:20 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-12-09-19-47-44</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico|11-12-2026 18:34]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=O´Higgins|Prioridad=Baja|Fecha=11-12-2026 18:34|NivelCobertura=Región|UbicacionCobertura=O´Higgins]]></description>
-<pubDate>Sat, 12 Dec 2026 02:55:18 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico|11-12-2026 16:40]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Valparaíso|Prioridad=Baja|Fecha=11-12-2026 16:40|NivelCobertura=Región|UbicacionCobertura=Valparaíso]]></description>
-<pubDate>Sat, 12 Dec 2026 02:55:18 GMT</pubDate>
+<pubDate>Sat, 12 Dec 2026 18:11:20 GMT</pubDate>
 </item>
 
 <item>
@@ -28,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico|11-12-2026 16:25]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Ñuble|Prioridad=Baja|Fecha=11-12-2026 16:25|NivelCobertura=Región|UbicacionCobertura=Ñuble]]></description>
-<pubDate>Sat, 12 Dec 2026 02:55:18 GMT</pubDate>
+<pubDate>Sat, 12 Dec 2026 18:11:20 GMT</pubDate>
 </item>
 
 <item>
@@ -36,15 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-10-21-01-26</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico|11-12-2026 16:15]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=11-12-2026 16:15|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
-<pubDate>Sat, 12 Dec 2026 02:55:18 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|11-12-2026 15:58]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=11-12-2026 15:58|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
-<pubDate>Sat, 12 Dec 2026 02:55:18 GMT</pubDate>
+<pubDate>Sat, 12 Dec 2026 18:11:20 GMT</pubDate>
 </item>
 
 </channel>
