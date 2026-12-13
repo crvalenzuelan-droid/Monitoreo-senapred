@@ -5,14 +5,30 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Sun, 13 Dec 2026 07:35:42 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 23:11:22 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la región de Los Lagos por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la región de Los Lagos por evento meteorológico|13-12-2026 14:41]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=13-12-2026 14:41|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
+<pubDate>Sun, 13 Dec 2026 23:11:22 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-10-21-01-26</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico|13-12-2026 14:25]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=13-12-2026 14:25|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
+<pubDate>Sun, 13 Dec 2026 23:11:22 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico|12-12-2026 21:40]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Atacama|Prioridad=Baja|Fecha=12-12-2026 21:40|NivelCobertura=Comuna|UbicacionCobertura=diego de almagro,tierra amarilla,alto del carmen,vallenar,freirina,copiapo,huasco]]></description>
-<pubDate>Sun, 13 Dec 2026 07:35:42 GMT</pubDate>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico|13-12-2026 13:21]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Atacama|Prioridad=Baja|Fecha=13-12-2026 13:21|NivelCobertura=Comuna|UbicacionCobertura=diego de almagro,tierra amarilla,alto del carmen,vallenar,freirina,copiapo,huasco]]></description>
+<pubDate>Sun, 13 Dec 2026 23:11:22 GMT</pubDate>
 </item>
 
 <item>
@@ -20,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34</link>
 <guid isPermaLink="false"><![CDATA[Se modifica cobertura y evento Alerta Temprana Preventiva para la provincia de Última Esperanza y comunas de Punta Arenas y Río Verde por precipitaciones|12-12-2026 20:49]]></guid>
 <description><![CDATA[Accion=Se modifica|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=12-12-2026 20:49|NivelCobertura=Región|UbicacionCobertura=Magallanes]]></description>
-<pubDate>Sun, 13 Dec 2026 07:35:42 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 23:11:22 GMT</pubDate>
 </item>
 
 <item>
@@ -28,23 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso|12-12-2026 19:18]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=Tarapacá|Prioridad=Media|Fecha=12-12-2026 19:18|NivelCobertura=Provincia|UbicacionCobertura=tamarugal]]></description>
-<pubDate>Sun, 13 Dec 2026 07:35:42 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico|12-12-2026 18:59]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Coquimbo|Prioridad=Baja|Fecha=12-12-2026 18:59|NivelCobertura=Comuna|UbicacionCobertura=monte patria,rio hurtado,la higuera,combarbala,salamanca,illapel,vicuna]]></description>
-<pubDate>Sun, 13 Dec 2026 07:35:42 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso|12-12-2026 18:07]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=Antofagasta|Prioridad=Media|Fecha=12-12-2026 18:07|NivelCobertura=Comuna|UbicacionCobertura=sierra gorda,antofagasta,maria elena]]></description>
-<pubDate>Sun, 13 Dec 2026 07:35:42 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 23:11:22 GMT</pubDate>
 </item>
 
 </channel>
