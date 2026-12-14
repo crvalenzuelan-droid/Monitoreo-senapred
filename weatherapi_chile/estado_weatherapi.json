@@ -1,8 +1,8 @@
 {
   "estado": "OK",
   "mensaje": "Pronostico generado correctamente",
-  "fecha_revision_chile": "2026-12-12T11:03:21.793263-03:00",
-  "fecha_esperada": "2026-12-12",
+  "fecha_revision_chile": "2026-12-14T08:46:42.336662-03:00",
+  "fecha_esperada": "2026-12-14",
   "cantidad_regiones": 16,
   "errores": []
 }
