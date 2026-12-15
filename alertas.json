@@ -1,5 +1,18 @@
 [
   {
+    "id_alerta": "Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor intenso|15-12-2026 11:43",
+    "accion": "Se declara",
+    "tipo": "Amarilla",
+    "prioridad": "Media",
+    "region": "Atacama",
+    "nivel_cobertura": "Comuna",
+    "ubicacion_cobertura": "diego de almagro,tierra amarilla,alto del carmen,vallenar,copiapo",
+    "fecha_senapred": "15-12-2026 11:43",
+    "titulo": "Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor intenso",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Atacama:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A684-2\n\n\t\n\nEvento de altas temperaturas en zonas de cordillera costa, valles, pampa y precordillera de la región (entre 30° y 35°C)\n\n\t\n\n14-12\n\n\t\n\n17-12\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED Atacama declara Alerta Amarilla por calor intenso para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición."
+  },
+  {
     "id_alerta": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|15-12-2026 11:20",
     "accion": "Monitoreo",
     "tipo": "Roja",
@@ -50,18 +63,5 @@
     "titulo": "Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01",
     "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Tarapacá:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A684-1\n\n\t\n\nEvento de altas temperaturas en zonas de pampa de la región.\n\n\t\n\n15-12\n\n\t\n\n16-12\n\n\t\n\nAbrir Aquí\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED Tarapacá declara Alerta Amarilla por calor intenso para la Provincia de Tamarugal, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\n\n\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\n\n\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición."
-  },
-  {
-    "id_alerta": "Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso|12-12-2026 18:07",
-    "accion": "Se declara",
-    "tipo": "Amarilla",
-    "prioridad": "Media",
-    "region": "Antofagasta",
-    "nivel_cobertura": "Comuna",
-    "ubicacion_cobertura": "sierra gorda,antofagasta,maria elena",
-    "fecha_senapred": "12-12-2026 18:07",
-    "titulo": "Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A684-1\n\n\t\n\nEvento de altas temperaturas en zonas de pampa de la región.\n\n\t\n\n15-12\n\n\t\n\n12-12\n\n\t\n\nAbrir Aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED Antofagasta declara Alerta Amarilla por calor intenso para las comunas de Antofagasta, Sierra Gorda y María Elena, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\n\n\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\n\n\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición.\n\n\n\n\nSENAPRED recomienda a la población evitar exponerse al sol durante las horas centrales del día (11:00 a 17:00 hrs. máxima radiación ultravioleta); y vigilar la temperatura corporal y condición de niños/as y adultos mayores, ya que dichos grupos suelen deshidratarse con facilidad."
   }
 ]
