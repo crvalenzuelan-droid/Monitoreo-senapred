@@ -18,9 +18,9 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
-14-12-2026 12:39
+14-12-2026 17:49
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
@@ -38,10 +38,6 @@ Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y Marí
 
 12-12-2026 18:07
 
-Se modifica Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico
-
-12-12-2026 16:32
-
 Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas
 
 12-12-2026 15:01
@@ -49,10 +45,6 @@ Se declara Alerta Temprana Preventiva para las comunas del borde costero contine
 Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay-Llay, Catemu, Santa María, San Felipe, Putaendo y Panquehue por crecida
 
 10-12-2026 23:07
-
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-07-12-2026 20:23
 
 Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida
 
