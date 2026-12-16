@@ -18,6 +18,30 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales
+
+16-12-2026 16:19
+
+Monitoreo Alerta Amarilla para la provincia de El Loa y las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso
+
+16-12-2026 15:56
+
+Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+16-12-2026 15:37
+
+Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
+
+16-12-2026 15:27
+
+Monitoreo Alerta Amarilla para la provincia del Tamarugal por calor intenso
+
+16-12-2026 14:19
+
+Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
+
+16-12-2026 12:46
+
 Se modifica Alerta Temprana Preventiva para la provincia de Última Esperanza y comunas de Punta Arenas y Río Verde por evento meteorológico
 
 15-12-2026 20:09
@@ -34,10 +58,6 @@ Se declara Alerta Temprana Preventiva para las comunas de Huasco y Freirina por 
 
 15-12-2026 16:09
 
-Se modifica cobertura de Alerta Amarilla para la provincia de El Loa y las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso
-
-15-12-2026 15:02
-
 Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor intenso
 
 15-12-2026 11:43
@@ -45,10 +65,6 @@ Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierr
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 15-12-2026 11:20
-
-Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso
-
-12-12-2026 19:18
 
 Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas
 
