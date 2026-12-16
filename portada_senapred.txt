@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+16-12-2026 18:12
+
 Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales
 
 16-12-2026 16:19
@@ -25,10 +29,6 @@ Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de
 Monitoreo Alerta Amarilla para la provincia de El Loa y las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso
 
 16-12-2026 15:56
-
-Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-16-12-2026 15:37
 
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
 

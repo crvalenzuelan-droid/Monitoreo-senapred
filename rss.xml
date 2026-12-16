@@ -5,14 +5,22 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Wed, 16 Dec 2026 20:00:53 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 22:40:56 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|16-12-2026 18:12]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=16-12-2026 18:12|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
+<pubDate>Wed, 16 Dec 2026 22:40:56 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales|16-12-2026 16:19]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Coquimbo|Prioridad=Baja|Fecha=16-12-2026 16:19|NivelCobertura=Región|UbicacionCobertura=Coquimbo]]></description>
-<pubDate>Wed, 16 Dec 2026 20:00:53 GMT</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:40:56 GMT</pubDate>
 </item>
 
 <item>
@@ -20,15 +28,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para la provincia de El Loa y las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso|16-12-2026 15:56]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Antofagasta|Prioridad=Media|Fecha=16-12-2026 15:56|NivelCobertura=Región|UbicacionCobertura=Antofagasta]]></description>
-<pubDate>Wed, 16 Dec 2026 20:00:53 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|16-12-2026 15:37]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=16-12-2026 15:37|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
-<pubDate>Wed, 16 Dec 2026 20:00:53 GMT</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:40:56 GMT</pubDate>
 </item>
 
 <item>
@@ -36,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico|16-12-2026 15:27]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=16-12-2026 15:27|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
-<pubDate>Wed, 16 Dec 2026 20:00:53 GMT</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:40:56 GMT</pubDate>
 </item>
 
 <item>
@@ -44,7 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para la provincia del Tamarugal por calor intenso|16-12-2026 14:19]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Tarapacá|Prioridad=Media|Fecha=16-12-2026 14:19|NivelCobertura=Provincia|UbicacionCobertura=tamarugal]]></description>
-<pubDate>Wed, 16 Dec 2026 20:00:53 GMT</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:40:56 GMT</pubDate>
 </item>
 
 </channel>
