@@ -18,13 +18,21 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso
+Se declara Alerta Roja para la comuna de Puerto Montt por tornado
 
-17-12-2026 16:56
+17-12-2026 20:33
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
-17-12-2026 16:30
+17-12-2026 18:43
+
+Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
+
+17-12-2026 17:36
+
+Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso
+
+17-12-2026 16:56
 
 Se declara Alerta Roja para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor extremo y cancela Alerta Amarilla por calor intenso
 
