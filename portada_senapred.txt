@@ -46,10 +46,6 @@ Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento me
 
 16-12-2026 12:46
 
-Se modifica Alerta Temprana Preventiva para la provincia de Última Esperanza y comunas de Punta Arenas y Río Verde por evento meteorológico
-
-15-12-2026 20:09
-
 Se declara Alerta Amarilla para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por calor intenso
 
 15-12-2026 16:20
