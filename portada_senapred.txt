@@ -46,10 +46,6 @@ Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de
 
 16-12-2026 16:19
 
-Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
-
-16-12-2026 15:27
-
 Monitoreo Alerta Amarilla para la provincia del Tamarugal por calor intenso
 
 16-12-2026 14:19
@@ -57,10 +53,6 @@ Monitoreo Alerta Amarilla para la provincia del Tamarugal por calor intenso
 Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
 
 16-12-2026 12:46
-
-Se declara Alerta Amarilla para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por calor intenso
-
-15-12-2026 16:20
 
 Se declara Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento
 
