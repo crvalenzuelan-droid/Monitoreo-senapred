@@ -18,25 +18,41 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado
+Monitoreo Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo
 
-18-12-2026 02:51
+18-12-2026 17:22
+
+Se declara Alerta Temprana Preventiva para la Provincia de El Loa y comunas de Antofagasta y Taltal por tormentas eléctricas
+
+18-12-2026 17:15
+
+Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
+
+18-12-2026 16:50
+
+Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
+
+18-12-2026 16:36
+
+Se modifica cobertura Alerta Roja para la Región de Antofagasta por calor extremo
+
+18-12-2026 16:16
+
+Se declara Alerta Roja para la Región de Coquimbo por calor extremo
+
+18-12-2026 16:01
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
-17-12-2026 18:43
+18-12-2026 14:52
 
-Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas
+Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas
 
-17-12-2026 17:36
+18-12-2026 14:30
 
-Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso
+Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado
 
-17-12-2026 16:56
-
-Se declara Alerta Roja para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor extremo y cancela Alerta Amarilla por calor intenso
-
-17-12-2026 15:53
+18-12-2026 02:51
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
@@ -65,10 +81,6 @@ Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por cr
 Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
 04-12-2026 19:45
-
-Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
-
-04-12-2026 17:01
 
 Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde
 
