@@ -18,9 +18,9 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Roja para la comuna de Puerto Montt por tornado
+Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado
 
-17-12-2026 20:33
+18-12-2026 02:51
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
@@ -69,10 +69,6 @@ Se declara Alerta Temprana Preventiva para las comunas de Huasco y Freirina por 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 15-12-2026 11:20
-
-Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas
-
-12-12-2026 15:01
 
 Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida
 
