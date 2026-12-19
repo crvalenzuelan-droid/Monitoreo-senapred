@@ -5,14 +5,22 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:48:20 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:56:30 GMT</lastBuildDate>
 
 <item>
-<title><![CDATA[Monitoreo Alerta Roja para la comuna de La Cruz por incendio forestal]]></title>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico|19-12-2026 11:59]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=19-12-2026 11:59|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
+<pubDate>Sat, 19 Dec 2026 15:56:30 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Roja para la Comuna de La Cruz por incendio forestal]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la comuna de La Cruz por incendio forestal|18-12-2026 23:56]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Valparaíso|Prioridad=Alta|Fecha=18-12-2026 23:56|NivelCobertura=Comuna|UbicacionCobertura=la cruz]]></description>
-<pubDate>Sat, 19 Dec 2026 12:48:20 GMT</pubDate>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la Comuna de La Cruz por incendio forestal|19-12-2026 10:34]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Valparaíso|Prioridad=Alta|Fecha=19-12-2026 10:34|NivelCobertura=Comuna|UbicacionCobertura=la cruz]]></description>
+<pubDate>Sat, 19 Dec 2026 15:56:30 GMT</pubDate>
 </item>
 
 <item>
@@ -20,7 +28,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo|18-12-2026 17:22]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Atacama|Prioridad=Alta|Fecha=18-12-2026 17:22|NivelCobertura=Comuna|UbicacionCobertura=diego de almagro,tierra amarilla,alto del carmen,vallenar,copiapo]]></description>
-<pubDate>Sat, 19 Dec 2026 12:48:20 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:56:30 GMT</pubDate>
 </item>
 
 <item>
@@ -28,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Provincia de El Loa y comunas de Antofagasta y Taltal por tormentas eléctricas|18-12-2026 17:15]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Antofagasta|Prioridad=Baja|Fecha=18-12-2026 17:15|NivelCobertura=Región|UbicacionCobertura=Antofagasta]]></description>
-<pubDate>Sat, 19 Dec 2026 12:48:20 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:56:30 GMT</pubDate>
 </item>
 
 <item>
@@ -36,15 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas|18-12-2026 16:50]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=18-12-2026 16:50|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Sat, 19 Dec 2026 12:48:20 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-pinto-y-coihueco-por-actividad-del-complejo-volcanico-nevados-de-chillan-2026-06-15-18-49-10</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán|18-12-2026 16:36]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Ñuble|Prioridad=Baja|Fecha=18-12-2026 16:36|NivelCobertura=Comuna|UbicacionCobertura=coihueco,pinto]]></description>
-<pubDate>Sat, 19 Dec 2026 12:48:20 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 15:56:30 GMT</pubDate>
 </item>
 
 </channel>

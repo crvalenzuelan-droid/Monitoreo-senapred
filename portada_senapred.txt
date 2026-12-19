@@ -18,9 +18,13 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Roja para la comuna de La Cruz por incendio forestal
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
-18-12-2026 23:56
+19-12-2026 11:59
+
+Monitoreo Alerta Roja para la Comuna de La Cruz por incendio forestal
+
+19-12-2026 10:34
 
 Monitoreo Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo
 
@@ -45,10 +49,6 @@ Se modifica cobertura Alerta Roja para la Región de Antofagasta por calor extre
 Se declara Alerta Roja para la Región de Coquimbo por calor extremo
 
 18-12-2026 16:01
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-18-12-2026 14:52
 
 Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas
 
