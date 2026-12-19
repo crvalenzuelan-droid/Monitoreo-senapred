@@ -18,13 +18,17 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
+
+19-12-2026 14:34
+
+Se cancela Alerta Roja y declara Alerta Amarilla para la Comuna de La Cruz por incendio forestal
+
+19-12-2026 13:09
+
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
 19-12-2026 11:59
-
-Monitoreo Alerta Roja para la Comuna de La Cruz por incendio forestal
-
-19-12-2026 10:34
 
 Monitoreo Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo
 
@@ -41,10 +45,6 @@ Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna d
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
 18-12-2026 16:36
-
-Se modifica cobertura Alerta Roja para la Región de Antofagasta por calor extremo
-
-18-12-2026 16:16
 
 Se declara Alerta Roja para la Región de Coquimbo por calor extremo
 
