@@ -18,13 +18,17 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico
+
+19-12-2026 15:44
+
+Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento
+
+19-12-2026 15:14
+
 Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
 
 19-12-2026 14:34
-
-Se cancela Alerta Roja y declara Alerta Amarilla para la Comuna de La Cruz por incendio forestal
-
-19-12-2026 13:09
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
@@ -65,10 +69,6 @@ Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Sa
 Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales
 
 16-12-2026 16:19
-
-Se declara Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento
-
-15-12-2026 16:09
 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
