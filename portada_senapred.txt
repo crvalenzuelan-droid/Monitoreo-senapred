@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
+
+19-12-2026 18:19
+
 Se declara Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico
 
 19-12-2026 15:44
@@ -25,10 +29,6 @@ Se declara Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Ran
 Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento
 
 19-12-2026 15:14
-
-Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
-
-19-12-2026 14:34
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
