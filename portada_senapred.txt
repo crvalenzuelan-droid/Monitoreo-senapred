@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Se modifica cobertura de Alerta Roja a para la Región de Atacama por calor extremo
+
+19-12-2026 19:31
+
 Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
 
 19-12-2026 18:19
@@ -33,10 +37,6 @@ Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañara
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
 19-12-2026 11:59
-
-Monitoreo Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo
-
-18-12-2026 17:22
 
 Se declara Alerta Temprana Preventiva para la Provincia de El Loa y comunas de Antofagasta y Taltal por tormentas eléctricas
 
