@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales
+
+19-12-2026 21:43
+
+Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado
+
+19-12-2026 21:22
+
 Se modifica cobertura de Alerta Roja a para la Región de Atacama por calor extremo
 
 19-12-2026 19:31
@@ -57,10 +65,6 @@ Se declara Alerta Roja para la Región de Coquimbo por calor extremo
 Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas
 
 18-12-2026 14:30
-
-Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado
-
-18-12-2026 02:51
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
