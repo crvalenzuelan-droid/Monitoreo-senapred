@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
+
+20-12-2026 15:29
+
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+20-12-2026 14:47
+
 Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales
 
 19-12-2026 21:43
@@ -41,10 +49,6 @@ Se declara Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Ran
 Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento
 
 19-12-2026 15:14
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-19-12-2026 11:59
 
 Se declara Alerta Temprana Preventiva para la Provincia de El Loa y comunas de Antofagasta y Taltal por tormentas eléctricas
 
@@ -81,10 +85,6 @@ Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por cr
 Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario
 
 04-12-2026 19:45
-
-Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde
-
-03-12-2026 15:10
 
 Ayuda
 Biblio GRD
