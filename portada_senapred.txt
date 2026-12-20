@@ -62,10 +62,6 @@ Se declara Alerta Roja para la Región de Coquimbo por calor extremo
 
 18-12-2026 16:01
 
-Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas
-
-18-12-2026 14:30
-
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 17-12-2026 13:15
