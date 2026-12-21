@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+21-12-2026 09:05
+
 Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso
 
 20-12-2026 22:40
@@ -49,10 +53,6 @@ Se declara Alerta Temprana Preventiva para las provincias de Coyhaique y Aysén 
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
 
 20-12-2026 15:29
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-20-12-2026 14:47
 
 Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales
 
