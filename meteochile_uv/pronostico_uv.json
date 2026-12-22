@@ -1,8 +1,8 @@
 {
   "fuente": "Dirección Meteorológica de Chile",
   "producto": "Pronóstico nacional de radiación UV",
-  "fecha_pronostico": "21-12-2026",
-  "fecha_generacion_utc": "2026-12-21T20:13:23.837698+00:00",
+  "fecha_pronostico": "22-12-2026",
+  "fecha_generacion_utc": "2026-12-22T17:36:51.210995+00:00",
   "valor_maximo_nacional": null,
   "regiones": [
     {
