@@ -18,6 +18,26 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
+
+21-12-2026 20:39
+
+Monitoreo Alerta Roja para la Región de Atacama por calor extremo
+
+21-12-2026 19:51
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
+
+21-12-2026 19:03
+
+Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y las comunas de Antofagasta y Taltal
+
+21-12-2026 18:51
+
+Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
+
+21-12-2026 18:37
+
 Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 
 21-12-2026 16:31
@@ -46,10 +66,6 @@ Monitoreo Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Ranc
 
 20-12-2026 17:57
 
-Monitoreo Alerta Roja para la Región de Atacama por calor extremo
-
-20-12-2026 17:26
-
 Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
 
 20-12-2026 17:15
@@ -58,33 +74,13 @@ Monitoreo Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Cop
 
 20-12-2026 16:37
 
-Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
-
-20-12-2026 16:18
-
 Se declara Alerta Temprana Preventiva para las provincias de Coyhaique y Aysén por evento meteorológico
 
 20-12-2026 15:43
 
-Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
-
-20-12-2026 15:29
-
 Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales
 
 19-12-2026 21:43
-
-Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado
-
-19-12-2026 21:22
-
-Se declara Alerta Temprana Preventiva para la Provincia de El Loa y comunas de Antofagasta y Taltal por tormentas eléctricas
-
-18-12-2026 17:15
-
-Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas
-
-18-12-2026 16:50
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
