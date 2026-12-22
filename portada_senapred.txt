@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento
+
+21-12-2026 22:10
+
 Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
 
 21-12-2026 20:39
@@ -70,10 +74,6 @@ Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
 
 20-12-2026 17:15
 
-Monitoreo Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento
-
-20-12-2026 16:37
-
 Se declara Alerta Temprana Preventiva para las provincias de Coyhaique y Aysén por evento meteorológico
 
 20-12-2026 15:43
@@ -85,10 +85,6 @@ Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco p
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
 18-12-2026 16:36
-
-Se declara Alerta Roja para la Región de Coquimbo por calor extremo
-
-18-12-2026 16:01
 
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
