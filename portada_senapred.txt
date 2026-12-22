@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+22-12-2026 08:43
+
 Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento
 
 21-12-2026 22:10
@@ -45,10 +49,6 @@ Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento met
 Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 
 21-12-2026 16:31
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-21-12-2026 16:07
 
 Se declara Alerta Temprana Preventiva para la Región del Ñuble por evento meteorológico
 
