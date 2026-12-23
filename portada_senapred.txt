@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la comuna de Tocopilla por precipitaciones
+
+23-12-2026 03:10
+
+Se declara Alerta Temprana Preventiva para la comuna de Punta Arenas por precipitaciones
+
+22-12-2026 23:52
+
 Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo
 
 22-12-2026 21:26
@@ -101,10 +109,6 @@ Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 15-12-2026 11:20
-
-Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida
-
-07-12-2026 16:34
 
 Ayuda
 Biblio GRD
