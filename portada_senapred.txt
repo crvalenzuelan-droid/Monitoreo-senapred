@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
+
+23-12-2026 16:29
+
 Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
 
 23-12-2026 15:12
@@ -25,10 +29,6 @@ Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento
 Se declara Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por tormentas eléctricas
 
 23-12-2026 13:40
-
-Se modifica evento de Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
-
-23-12-2026 13:32
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
