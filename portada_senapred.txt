@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+
+24-12-2026 10:25
+
+Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
+
+24-12-2026 08:54
+
 Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
 
 24-12-2026 00:37
@@ -25,10 +33,6 @@ Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de
 Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
 
 23-12-2026 20:55
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
-
-23-12-2026 18:04
 
 Se declara Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por tormentas eléctricas
 
