@@ -18,25 +18,37 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
 
-24-12-2026 10:25
+24-12-2026 16:27
+
+Se modifica evento de Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por evento meteorológico
+
+24-12-2026 16:12
+
+Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
+
+24-12-2026 16:09
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
-24-12-2026 08:54
+24-12-2026 15:47
 
-Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
+Monitoreo Alerta Roja para la Región de Atacama por calor extremo
 
-24-12-2026 00:37
+24-12-2026 15:33
+
+Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la provincia de El Loa y las comunas de Antofagasta y Taltal
+
+24-12-2026 14:19
+
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
+
+24-12-2026 14:11
 
 Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico
 
 23-12-2026 20:55
-
-Se declara Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por tormentas eléctricas
-
-23-12-2026 13:40
 
 Se modifica cobertura de Alerta Roja para las comunas de Antofagasta, Mejillones, Tocopilla, Taltal y San Pedro de Atacama por calor extremo
 
@@ -58,17 +70,9 @@ Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteo
 
 22-12-2026 13:51
 
-Monitoreo Alerta Roja para la Región de Atacama por calor extremo
-
-22-12-2026 13:17
-
 Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento
 
 21-12-2026 22:10
-
-Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y las comunas de Antofagasta y Taltal
-
-21-12-2026 18:51
 
 Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 
@@ -97,10 +101,6 @@ Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por a
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 17-12-2026 13:15
-
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-15-12-2026 11:20
 
 Ayuda
 Biblio GRD
