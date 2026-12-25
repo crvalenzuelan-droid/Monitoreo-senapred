@@ -18,6 +18,26 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales
+
+25-12-2026 17:33
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
+
+25-12-2026 16:39
+
+Monitoreo Alerta Temprana Preventiva para la región del Maule por evento meteorológico
+
+25-12-2026 16:35
+
+Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
+
+25-12-2026 14:55
+
+Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico
+
+25-12-2026 14:45
+
 Monitoreo Alerta Temprana Preventiva para la región de La Araucanía por evento meteorológico
 
 25-12-2026 12:36
@@ -26,17 +46,9 @@ Monitoreo Alerta Amarilla para la comuna de Tocopilla por precipitaciones
 
 25-12-2026 11:45
 
-Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico
-
-25-12-2026 09:00
-
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
 25-12-2026 08:46
-
-Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
-
-25-12-2026 01:05
 
 Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
 
@@ -62,10 +74,6 @@ Monitoreo Alerta Temprana Preventiva para la región de Ñuble por evento meteor
 
 22-12-2026 16:15
 
-Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico
-
-22-12-2026 14:15
-
 Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 
 21-12-2026 16:31
@@ -89,10 +97,6 @@ Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco p
 Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
 
 18-12-2026 16:36
-
-Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
-
-17-12-2026 13:15
 
 Ayuda
 Biblio GRD
