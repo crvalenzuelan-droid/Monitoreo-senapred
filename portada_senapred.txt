@@ -18,21 +18,21 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Roja para las comunas de Antofagasta, Mejillones, Tocopilla, Taltal y San Pedro de Atacama por calor extremo
+Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones
 
-24-12-2026 18:58
+25-12-2026 04:39
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
+
+25-12-2026 01:05
 
 Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
 
-24-12-2026 16:27
+25-12-2026 00:59
 
 Se modifica evento de Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por evento meteorológico
 
 24-12-2026 16:12
-
-Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
-
-24-12-2026 16:09
 
 Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico
 
