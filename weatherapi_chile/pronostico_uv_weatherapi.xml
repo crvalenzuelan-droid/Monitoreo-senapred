@@ -4,13 +4,13 @@
 <link>https://www.weatherapi.com/</link>
 <description>Pronóstico nacional diario de radiación UV</description>
 <language>es-cl</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:27:22 -0300</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:40:29 -0300</lastBuildDate>
 
 <item>
-<title><![CDATA[Pronóstico Nacional de Radiación UV WeatherAPI | 24-12-2026]]></title>
+<title><![CDATA[Pronóstico Nacional de Radiación UV WeatherAPI | 26-12-2026]]></title>
 <link>https://www.weatherapi.com/</link>
-<guid isPermaLink="false"><![CDATA[UV-NACIONAL-WEATHERAPI|24-12-2026]]></guid>
-<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=24-12-2026|MaximoNacional=16.5|Extremo=Arica y Parinacota (15.4), Tarapacá (16.1), Antofagasta (16.4), Atacama (16.5), Coquimbo (14.7), Valparaíso (11.9), O´Higgins (11.7), Maule (11.7), Ñuble (12.2), Biobío (12.2)|MuyAlto=Metropolitana (10.5), La Araucanía (9.1), Los Ríos (10.8), Los Lagos (9.0)|Alto=Magallanes (6.9)|Moderado=Aysén (5.7)|Bajo=|NoDisponible=]]></description>
-<pubDate>Thu, 24 Dec 2026 09:27:22 -0300</pubDate>
+<guid isPermaLink="false"><![CDATA[UV-NACIONAL-WEATHERAPI|26-12-2026]]></guid>
+<description><![CDATA[Fuente=WeatherAPI.com|FechaPronostico=26-12-2026|MaximoNacional=16.2|Extremo=Arica y Parinacota (15.2), Tarapacá (15.5), Antofagasta (16.2), Atacama (16.2), Coquimbo (14.9), Valparaíso (13.9), Metropolitana (14.0), O´Higgins (13.5), Maule (12.8), Ñuble (12.6), Biobío (12.6)|MuyAlto=Los Ríos (8.7), Los Lagos (10.6), Aysén (10.8)|Alto=La Araucanía (7.9)|Moderado=Magallanes (3.9)|Bajo=|NoDisponible=]]></description>
+<pubDate>Sat, 26 Dec 2026 10:40:29 -0300</pubDate>
 </item>
 </channel></rss>
