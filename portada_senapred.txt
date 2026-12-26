@@ -18,13 +18,29 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y comuna de Camarones por evento meteorológico
+
+25-12-2026 21:45
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas
+
+25-12-2026 19:22
+
+Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+
+25-12-2026 18:46
+
+Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico
+
+25-12-2026 18:38
+
+Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico
+
+25-12-2026 17:56
+
 Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales
 
 25-12-2026 17:33
-
-Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
-
-25-12-2026 16:39
 
 Monitoreo Alerta Temprana Preventiva para la región del Maule por evento meteorológico
 
@@ -34,14 +50,6 @@ Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Sa
 
 25-12-2026 14:55
 
-Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico
-
-25-12-2026 14:45
-
-Monitoreo Alerta Temprana Preventiva para la región de La Araucanía por evento meteorológico
-
-25-12-2026 12:36
-
 Monitoreo Alerta Amarilla para la comuna de Tocopilla por precipitaciones
 
 25-12-2026 11:45
@@ -50,25 +58,9 @@ Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento met
 
 25-12-2026 08:46
 
-Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
-
-25-12-2026 00:59
-
-Se modifica evento de Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por evento meteorológico
-
-24-12-2026 16:12
-
-Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la provincia de El Loa y las comunas de Antofagasta y Taltal
-
-24-12-2026 14:19
-
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 24-12-2026 14:11
-
-Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico
-
-22-12-2026 18:05
 
 Monitoreo Alerta Temprana Preventiva para la región de Ñuble por evento meteorológico
 
@@ -85,10 +77,6 @@ Se declara Alerta Temprana Preventiva para las comunas del borde costero contine
 Monitoreo Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico
 
 20-12-2026 17:57
-
-Se declara Alerta Temprana Preventiva para las provincias de Coyhaique y Aysén por evento meteorológico
-
-20-12-2026 15:43
 
 Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales
 
