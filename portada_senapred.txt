@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico
+
+26-12-2026 16:30
+
+Se declara Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable
+
+26-12-2026 16:11
+
 Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal
 
 26-12-2026 15:48
@@ -36,7 +44,7 @@ Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de
 
 Se declara Alerta Temprana Preventiva para la región de Ñuble por amenaza de incendios forestales
 
-26-12-2026 14:25
+26-12-2026 14:26
 
 Se declara Alerta Temprana Preventiva para la región de Valparaíso, exceptuando la provincia de Isla de Pascua y comuna de Juan Fernández, por amenaza de incendios forestales
 
