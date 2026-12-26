@@ -5,14 +5,30 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:12:18 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 07:18:37 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales|25-12-2026 23:03]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Arica y Parinacota,Valparaíso,Biobío|Prioridad=Baja|Fecha=25-12-2026 23:03|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota,Valparaíso,Biobío]]></description>
+<pubDate>Sat, 26 Dec 2026 07:18:37 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para las comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico|25-12-2026 22:35]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=O´Higgins|Prioridad=Baja|Fecha=25-12-2026 22:35|NivelCobertura=Comuna|UbicacionCobertura=san fernando,rancagua,machali,rengo]]></description>
+<pubDate>Sat, 26 Dec 2026 07:18:37 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y comuna de Camarones por evento meteorológico]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y comuna de Camarones por evento meteorológico|25-12-2026 21:45]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=25-12-2026 21:45|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Sat, 26 Dec 2026 01:12:18 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:18:37 GMT</pubDate>
 </item>
 
 <item>
@@ -20,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas|25-12-2026 19:22]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Antofagasta|Prioridad=Baja|Fecha=25-12-2026 19:22|NivelCobertura=Región|UbicacionCobertura=Antofagasta]]></description>
-<pubDate>Sat, 26 Dec 2026 01:12:18 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:18:37 GMT</pubDate>
 </item>
 
 <item>
@@ -28,23 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico|25-12-2026 18:46]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Tarapacá|Prioridad=Baja|Fecha=25-12-2026 18:46|NivelCobertura=Provincia|UbicacionCobertura=tamarugal]]></description>
-<pubDate>Sat, 26 Dec 2026 01:12:18 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico|25-12-2026 18:38]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Biobío|Prioridad=Baja|Fecha=25-12-2026 18:38|NivelCobertura=Región|UbicacionCobertura=Biobío]]></description>
-<pubDate>Sat, 26 Dec 2026 01:12:18 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico|25-12-2026 17:56]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=25-12-2026 17:56|NivelCobertura=Región|UbicacionCobertura=Magallanes]]></description>
-<pubDate>Sat, 26 Dec 2026 01:12:18 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 07:18:37 GMT</pubDate>
 </item>
 
 </channel>
