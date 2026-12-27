@@ -38,10 +38,6 @@ Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antá
 
 26-12-2026 16:30
 
-Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal
-
-26-12-2026 15:48
-
 Se declara Alerta Temprana Preventiva para la región del Maule por amenaza de incendios forestales
 
 26-12-2026 14:56
@@ -61,14 +57,6 @@ Se declara Alerta Temprana Preventiva para la región de Valparaíso, exceptuand
 Se declara Alerta Temprana Preventiva para la región de O'Higgins por amenaza de incendios forestales
 
 26-12-2026 11:03
-
-Se Modifica cobertura Alerta Temprana Preventiva para las comunas de Navidad, Litueche, La Estrella, Pichilemu, Marchigue y Paredones por evento meteorológico
-
-26-12-2026 08:44
-
-Monitoreo Alerta Temprana Preventiva para la región del Maule por evento meteorológico
-
-26-12-2026 08:40
 
 Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico
 
