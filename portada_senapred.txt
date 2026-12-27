@@ -18,9 +18,21 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico
 
-27-12-2026 02:57
+27-12-2026 14:10
+
+Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+
+27-12-2026 14:03
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico
+
+27-12-2026 13:26
+
+Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
+
+27-12-2026 13:14
 
 Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable
 
@@ -30,21 +42,9 @@ Monitoreo Alerta Temprana Preventiva para las comunas del borde costero entre la
 
 26-12-2026 19:32
 
-Se modifica Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico
-
-26-12-2026 17:55
-
-Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico
-
-26-12-2026 16:30
-
 Se declara Alerta Temprana Preventiva para la región del Maule por amenaza de incendios forestales
 
 26-12-2026 14:56
-
-Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
-
-26-12-2026 14:31
 
 Se declara Alerta Temprana Preventiva para la región de Ñuble por amenaza de incendios forestales
 
