@@ -20,7 +20,11 @@ Limpiar Filtros
 
 Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
 
-26-12-2026 21:05
+27-12-2026 02:57
+
+Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable
+
+27-12-2026 02:02
 
 Monitoreo Alerta Temprana Preventiva para las comunas del borde costero entre las regiones de Arica y Parinacota y Biobío, incluida la comuna de Juan Fernández en la Región de Valparaíso, por marejadas anormales
 
@@ -33,10 +37,6 @@ Se modifica Alerta Temprana Preventiva para la Provincia de El Loa y las comunas
 Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico
 
 26-12-2026 16:30
-
-Se declara Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable
-
-26-12-2026 16:11
 
 Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal
 
