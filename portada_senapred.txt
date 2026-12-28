@@ -20,7 +20,15 @@ Limpiar Filtros
 
 Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
 
-28-12-2026 07:28
+28-12-2026 14:31
+
+Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
+
+28-12-2026 14:21
+
+Se declara Alerta Amarilla para la Región de O’Higgins por calor intenso
+
+28-12-2026 14:01
 
 Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones
 
@@ -46,10 +54,6 @@ Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de se
 
 27-12-2026 02:02
 
-Monitoreo Alerta Temprana Preventiva para las comunas del borde costero entre las regiones de Arica y Parinacota y Biobío, incluida la comuna de Juan Fernández en la Región de Valparaíso, por marejadas anormales
-
-26-12-2026 19:32
-
 Se declara Alerta Temprana Preventiva para la región del Maule por amenaza de incendios forestales
 
 26-12-2026 14:56
@@ -73,10 +77,6 @@ Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antá
 Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales
 
 25-12-2026 17:33
-
-Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
-
-25-12-2026 14:55
 
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
