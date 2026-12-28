@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso
+
+28-12-2026 14:44
+
 Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico
 
 28-12-2026 14:31
@@ -41,10 +45,6 @@ Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento me
 Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico
 
 27-12-2026 16:15
-
-Se declara Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso
-
-27-12-2026 15:22
 
 Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
 

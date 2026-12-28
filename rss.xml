@@ -5,14 +5,22 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:53:01 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:14:24 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso|28-12-2026 14:44]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Valparaíso|Prioridad=Media|Fecha=28-12-2026 14:44|NivelCobertura=Región|UbicacionCobertura=Valparaíso]]></description>
+<pubDate>Mon, 28 Dec 2026 18:14:24 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico|28-12-2026 14:31]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=28-12-2026 14:31|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Mon, 28 Dec 2026 17:53:01 GMT</pubDate>
+<pubDate>Mon, 28 Dec 2026 18:14:24 GMT</pubDate>
 </item>
 
 <item>
@@ -20,7 +28,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde|28-12-2026 14:21]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Coquimbo|Prioridad=Alta|Fecha=28-12-2026 14:21|NivelCobertura=Comuna|UbicacionCobertura=monte patria,rio hurtado,salamanca,illapel,vicuna,ovalle]]></description>
-<pubDate>Mon, 28 Dec 2026 17:53:01 GMT</pubDate>
+<pubDate>Mon, 28 Dec 2026 18:14:24 GMT</pubDate>
 </item>
 
 <item>
@@ -28,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-ohiggins-por-calor-intenso-2026-12-28-14-04-13</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para la Región de O’Higgins por calor intenso|28-12-2026 14:01]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=O´Higgins|Prioridad=Media|Fecha=28-12-2026 14:01|NivelCobertura=Región|UbicacionCobertura=O´Higgins]]></description>
-<pubDate>Mon, 28 Dec 2026 17:53:01 GMT</pubDate>
+<pubDate>Mon, 28 Dec 2026 18:14:24 GMT</pubDate>
 </item>
 
 <item>
@@ -36,15 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-28-01-58-07</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones|28-12-2026 01:56]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=Antofagasta|Prioridad=Media|Fecha=28-12-2026 01:56|NivelCobertura=Comuna|UbicacionCobertura=tocopilla]]></description>
-<pubDate>Mon, 28 Dec 2026 17:53:01 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico|27-12-2026 18:41]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=27-12-2026 18:41|NivelCobertura=Región|UbicacionCobertura=Magallanes]]></description>
-<pubDate>Mon, 28 Dec 2026 17:53:01 GMT</pubDate>
+<pubDate>Mon, 28 Dec 2026 18:14:24 GMT</pubDate>
 </item>
 
 </channel>
