@@ -18,6 +18,10 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
+
+29-12-2026 03:19
+
 Monitoreo Alerta Amarilla para la comuna de Puerto Montt por Interrupción de Servicio Básico de Agua Potable
 
 28-12-2026 20:36
@@ -85,10 +89,6 @@ Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antá
 Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales
 
 25-12-2026 17:33
-
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-24-12-2026 14:11
 
 Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 
