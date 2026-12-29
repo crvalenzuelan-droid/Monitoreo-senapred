@@ -1,5 +1,18 @@
 [
   {
+    "id_alerta": "Se declara Alerta Amarilla para la Región del Maule por calor intenso|29-12-2026 13:39",
+    "accion": "Se declara",
+    "tipo": "Amarilla",
+    "prioridad": "Media",
+    "region": "Maule",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "Maule",
+    "fecha_senapred": "29-12-2026 13:39",
+    "titulo": "Se declara Alerta Amarilla para la Región del Maule por calor intenso",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región del Maule:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA217-1\n\n\t\n\nEvento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región.\n\n\t\n\n30-12\n\n\t\n\n01-01\n\n\t\n\nAbrir Aquí\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Maule declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\n\n\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\n\n\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición."
+  },
+  {
     "id_alerta": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|29-12-2026 03:19",
     "accion": "Monitoreo",
     "tipo": "Roja",
@@ -50,18 +63,5 @@
     "titulo": "Se declara Alerta Amarilla para la Región Metropolitana por calor intenso",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso-2026-12-28-18-23-09",
     "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región Metropolitana:\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA217\n\n\t\n\nEvento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región.\n\n\t\n\n30-12\n\n\t\n\n31-12\n\n\t\n\nAbrir Aquí\n\n\n\n\nAviso A715-6\n\n\t\n\nEvento de altas temperaturas en cordillera de la costa, valle y precordillera de la región.\n\n\t\n\n28-12\n\n\t\n\n01-01\n\n\t\n\nAbrir Aquí\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED Metropolitana declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición."
-  },
-  {
-    "id_alerta": "Se declara Alerta Amarilla para la Región de Ñuble por calor intenso|28-12-2026 18:13",
-    "accion": "Se declara",
-    "tipo": "Amarilla",
-    "prioridad": "Media",
-    "region": "Ñuble",
-    "nivel_cobertura": "Región",
-    "ubicacion_cobertura": "Ñuble",
-    "fecha_senapred": "28-12-2026 18:13",
-    "titulo": "Se declara Alerta Amarilla para la Región de Ñuble por calor intenso",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-uble-por-calor-intenso-2026-12-28-18-56-06",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Ñuble:\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA217\n\n\t\n\nEvento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región.\n\n\t\n\n31-12\n\n\t\n\n31-12\n\n\t\n\nAbrir Aquí\n\n\n\n\nAviso A715-6\n\n\t\n\nAltas temperaturas en cordillera de la costa, valle y precordillera de la región.\n\n\t\n\n01-01\n\n\t\n\n01-01\n\n\t\n\nAbrir Aquí\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Ñuble declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición."
   }
 ]
