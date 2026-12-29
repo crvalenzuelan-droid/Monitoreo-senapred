@@ -5,14 +5,38 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Mon, 28 Dec 2026 20:09:54 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:34:13 GMT</lastBuildDate>
 
 <item>
-<title><![CDATA[Se declara Alerta Roja para la Comuna de Marchihue por incendio forestal]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchihue-por-incendio-forestal-2026-12-28-17-05-33</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Roja para la Comuna de Marchihue por incendio forestal|28-12-2026 17:00]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=Roja|Region=No identificada|Prioridad=Alta|Fecha=28-12-2026 17:00|NivelCobertura=No identificada|UbicacionCobertura=]]></description>
-<pubDate>Mon, 28 Dec 2026 20:09:54 GMT</pubDate>
+<title><![CDATA[Monitoreo Alerta Amarilla para la comuna de Puerto Montt por Interrupción de Servicio Básico de Agua Potable]]></title>
+<link>https://www.senapred.cl/alerta/monitoreo-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-28-20-41-27</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para la comuna de Puerto Montt por Interrupción de Servicio Básico de Agua Potable|28-12-2026 20:36]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Los Lagos|Prioridad=Media|Fecha=28-12-2026 20:36|NivelCobertura=Comuna|UbicacionCobertura=puerto montt]]></description>
+<pubDate>Tue, 29 Dec 2026 00:34:13 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico|28-12-2026 18:25]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=28-12-2026 18:25|NivelCobertura=Región|UbicacionCobertura=Magallanes]]></description>
+<pubDate>Tue, 29 Dec 2026 00:34:13 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Se declara Alerta Amarilla para la Región Metropolitana por calor intenso]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso-2026-12-28-18-23-09</link>
+<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para la Región Metropolitana por calor intenso|28-12-2026 18:19]]></guid>
+<description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=Metropolitana|Prioridad=Media|Fecha=28-12-2026 18:19|NivelCobertura=Región|UbicacionCobertura=Metropolitana]]></description>
+<pubDate>Tue, 29 Dec 2026 00:34:13 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Se declara Alerta Amarilla para la Región de Ñuble por calor intenso]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-uble-por-calor-intenso-2026-12-28-18-56-06</link>
+<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla para la Región de Ñuble por calor intenso|28-12-2026 18:13]]></guid>
+<description><![CDATA[Accion=Se declara|Tipo=Amarilla|Region=Ñuble|Prioridad=Media|Fecha=28-12-2026 18:13|NivelCobertura=Región|UbicacionCobertura=Ñuble]]></description>
+<pubDate>Tue, 29 Dec 2026 00:34:13 GMT</pubDate>
 </item>
 
 <item>
@@ -20,31 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y la comuna de Camarones por evento meteorológico|28-12-2026 16:11]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=28-12-2026 16:11|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Mon, 28 Dec 2026 20:09:54 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se modifica cobertura de Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53</link>
-<guid isPermaLink="false"><![CDATA[Se modifica cobertura de Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico|28-12-2026 16:00]]></guid>
-<description><![CDATA[Accion=Se modifica|Tipo=ATP|Region=Antofagasta|Prioridad=Baja|Fecha=28-12-2026 16:00|NivelCobertura=Región|UbicacionCobertura=Antofagasta]]></description>
-<pubDate>Mon, 28 Dec 2026 20:09:54 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso|28-12-2026 14:44]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Valparaíso|Prioridad=Media|Fecha=28-12-2026 14:44|NivelCobertura=Región|UbicacionCobertura=Valparaíso]]></description>
-<pubDate>Mon, 28 Dec 2026 20:09:54 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde|28-12-2026 14:21]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Coquimbo|Prioridad=Alta|Fecha=28-12-2026 14:21|NivelCobertura=Comuna|UbicacionCobertura=monte patria,rio hurtado,salamanca,illapel,vicuna,ovalle]]></description>
-<pubDate>Mon, 28 Dec 2026 20:09:54 GMT</pubDate>
+<pubDate>Tue, 29 Dec 2026 00:34:13 GMT</pubDate>
 </item>
 
 </channel>

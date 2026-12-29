@@ -18,9 +18,21 @@ Limpiar Filtros
 <<
 >>
 
-Se declara Alerta Roja para la Comuna de Marchihue por incendio forestal
+Monitoreo Alerta Amarilla para la comuna de Puerto Montt por Interrupción de Servicio Básico de Agua Potable
 
-28-12-2026 17:00
+28-12-2026 20:36
+
+Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico
+
+28-12-2026 18:25
+
+Se declara Alerta Amarilla para la Región Metropolitana por calor intenso
+
+28-12-2026 18:19
+
+Se declara Alerta Amarilla para la Región de Ñuble por calor intenso
+
+28-12-2026 18:13
 
 Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y la comuna de Camarones por evento meteorológico
 
@@ -41,14 +53,6 @@ Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Sa
 Se declara Alerta Amarilla para la Región de O’Higgins por calor intenso
 
 28-12-2026 14:01
-
-Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones
-
-28-12-2026 01:56
-
-Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico
-
-27-12-2026 18:41
 
 Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
 
