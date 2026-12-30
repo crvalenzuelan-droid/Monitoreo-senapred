@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
+
+30-12-2026 15:15
+
+Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal
+
+30-12-2026 15:08
+
 Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
 
 30-12-2026 12:28
@@ -25,10 +33,6 @@ Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de
 Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico
 
 30-12-2026 11:37
-
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-29-12-2026 21:01
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida
 
