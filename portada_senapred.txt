@@ -18,21 +18,29 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
+
+29-12-2026 21:01
+
+Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida
+
+29-12-2026 20:41
+
+Se modifica cobertura de Alerta Temprana Preventiva para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine por evento meteorológico
+
+29-12-2026 20:03
+
+Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales
+
+29-12-2026 19:02
+
 Se declara Alerta Amarilla para la Región del Maule por calor intenso
 
 29-12-2026 13:39
 
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-29-12-2026 03:19
-
 Monitoreo Alerta Amarilla para la comuna de Puerto Montt por Interrupción de Servicio Básico de Agua Potable
 
 28-12-2026 20:36
-
-Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico
-
-28-12-2026 18:25
 
 Se declara Alerta Amarilla para la Región Metropolitana por calor intenso
 
