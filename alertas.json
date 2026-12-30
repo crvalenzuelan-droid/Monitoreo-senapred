@@ -1,5 +1,31 @@
 [
   {
+    "id_alerta": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales|30-12-2026 12:28",
+    "accion": "Se declara",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "Biobío",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "Biobío",
+    "fecha_senapred": "30-12-2026 12:28",
+    "titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08",
+    "detalle": "En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten. \n\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia."
+  },
+  {
+    "id_alerta": "Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico|30-12-2026 11:37",
+    "accion": "Se declara",
+    "tipo": "Amarilla",
+    "prioridad": "Media",
+    "region": "Tarapacá",
+    "nivel_cobertura": "Provincia",
+    "ubicacion_cobertura": "tamarugal",
+    "fecha_senapred": "30-12-2026 11:37",
+    "titulo": "Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) han sido cancelados los siguientes alertamientos meteorológicos para la Región de Tarapacá:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA216\n\n\t\n\nPrecipitaciones moderadas a fuertes en precordillera de la región.\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A712-3\n\n\t\n\nPrecipitaciones normales a moderadas en pampa, precordillera y cordillera de la región.\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A695-3\n\n\t\n\nProbables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera de la región.\n\n\t\n\nAbrir aquí\n\n\n\n\nNo obstante, considerando el Pronóstico Meteorológico Público, se prevén precipitaciones en el sector cordillerano de la región, estimando pertinente mantener el monitoreo preventivo de las estaciones de la Dirección General de Aguas (DGA), con el propósito de realizar un seguimiento oportuno de las condiciones hidrometeorológicas, identificar posibles condiciones de riesgo y adoptar las medidas preventivas necesarias para evitar situaciones de emergencia, contribuyendo así al resguardo y tranquilidad de la población y autoridades.\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Tarapacá cancela la Alerta Amarilla que se mantenía desde el 27 de diciembre y Declara Alerta Temprana Preventiva por evento meteorológico para la provincia del Tamarugal, vigente a partir de hoy y hasta que las condiciones así lo ameriten.\n\nCon la declaración de esta alerta, la comunidad debe mantenerse atenta a su entorno, revisar la seguridad de sus viviendas y el plan familia preparada, e informarse por canales oficiales evitando conductas de riesgo. De forma paralela, el SINAPRED intensifica el monitoreo territorial y el alistamiento de sus enlaces técnicos para actuar oportunamente ante cualquier intensificación del evento.\n\nSe declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n27-12-2026 14:03\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n27-12-2026 02:57\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n26-12-2026 21:05\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n26-12-2026 18:08\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n25-12-2026 18:46\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n25-12-2026 00:59\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 16:27\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 15:37\n\nSe declara Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 10:25"
+  },
+  {
     "id_alerta": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|29-12-2026 21:01",
     "accion": "Monitoreo",
     "tipo": "Roja",
@@ -37,31 +63,5 @@
     "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine por evento meteorológico",
     "url": "https://www.senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
     "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes:\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A724\n\n\t\n\nViento normal a moderado en pampa patagónica sur.\n\n\t\n\n30-12\n\n\t\n\n31-12\n\n\t\n\nAbrir aquí\n\nAdicionalmente, conforme a lo indicado en el Pronóstico Especial para el Paso John Gardner del Parque Nacional Torres del Paine, las condiciones estimadas entre el miércoles 30 y el jueves 31 de diciembre son las siguientes:\n\n•                    Temperatura mínima: entre -14 y 1°C.\n\n•                    Temperatura máxima: entre -5 y 5°C.\n\n•                    Viento: Hasta 120 km/h.\n\n•                    Isoterma 0°C: 1.500 – 3.200 m.s.n.m.\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Magallanes modifica la cobertura de la Alerta Temprana Preventiva por evento meteorológico para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine, que se encuentra vigente desde el 23 de diciembre y hasta que las condiciones así lo ameriten.\n\nCon esta alerta, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.\n\nMonitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico\n\n28-12-2026 18:25\n\nMonitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico\n\n27-12-2026 18:41\n\nMonitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico\n\n27-12-2026 14:10\n\nMonitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico\n\n26-12-2026 16:30"
-  },
-  {
-    "id_alerta": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales|29-12-2026 19:02",
-    "accion": "Se declara",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Coquimbo",
-    "nivel_cobertura": "Región",
-    "ubicacion_cobertura": "Coquimbo",
-    "fecha_senapred": "29-12-2026 19:02",
-    "titulo": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-29-20-04-50",
-    "detalle": "En consideración a estos antecedentes, la Dirección Regional de SENAPRED Coquimbo declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\n\nA partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire libre, no realicen actividades que puedan ocasionar chispas en zonas de vegetación -como utilización de maquinaria- e informen de inmediato la presencia de humo o focos de incendio a los organismos de respuesta. Por otra parte, el SINAPRED refuerza la vigilancia permanente del territorio generando el alistamiento de capacidades operativas para responder oportunamente.\n\nSENAPRED recomienda a la población mantener los alrededores de viviendas despejados de vegetación y desechos que se puedan quemar; evitar fumar en lugares con vegetación que pueda arder; no encender fogatas ni manipular fuentes de calor en zonas cercanas a vegetación; e informarse a través del Visor Chile Preparado sobre las áreas con mayor riesgo de incendios forestales (https://web.senapred.cl/visor-chile-preparado/). En caso de observar humo o fuego en zonas de vegetación avisar a: CONAF (130), Bomberos (132), Carabineros (133) o PDI (134).​"
-  },
-  {
-    "id_alerta": "Se declara Alerta Amarilla para la Región del Maule por calor intenso|29-12-2026 13:39",
-    "accion": "Se declara",
-    "tipo": "Amarilla",
-    "prioridad": "Media",
-    "region": "Maule",
-    "nivel_cobertura": "Región",
-    "ubicacion_cobertura": "Maule",
-    "fecha_senapred": "29-12-2026 13:39",
-    "titulo": "Se declara Alerta Amarilla para la Región del Maule por calor intenso",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región del Maule:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA217-1\n\n\t\n\nEvento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región.\n\n\t\n\n30-12\n\n\t\n\n01-01\n\n\t\n\nAbrir Aquí\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Maule declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten.\n\n\n\n\nA partir de la declaración de la alerta amarilla por calor intenso debido a la presencia de temperaturas extremas sostenidas en los próximos días, se debe tener presente que aumentan las situaciones de riesgo para la salud y el entorno. Por lo anterior, la comunidad debe intensificar las acciones de autoprotección, evitar la actividad física en las horas de mayor radiación solar, privilegiar situarse en lugares y espacios frescos, manteniéndose informados por canales oficiales.\n\n\n\n\nDe forma complementaria, el SINAPRED refuerza la vigilancia rigurosa y va alistando escalonadamente los recursos y capacidades operativas para atender oportunamente eventuales emergencias derivadas de esta condición."
   }
 ]

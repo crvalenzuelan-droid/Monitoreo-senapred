@@ -18,6 +18,14 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
+
+30-12-2026 12:28
+
+Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico
+
+30-12-2026 11:37
+
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 29-12-2026 21:01
@@ -61,10 +69,6 @@ Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Sa
 Se declara Alerta Amarilla para la Región de O’Higgins por calor intenso
 
 28-12-2026 14:01
-
-Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
-
-27-12-2026 14:03
 
 Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable
 
