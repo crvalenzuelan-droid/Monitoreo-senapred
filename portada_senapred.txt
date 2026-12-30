@@ -18,13 +18,25 @@ Limpiar Filtros
 <<
 >>
 
+Se declara Alerta Temprana Preventiva para la provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas
+
+30-12-2026 15:49
+
+Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas
+
+30-12-2026 15:45
+
+Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida
+
+30-12-2026 15:41
+
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 30-12-2026 15:15
 
 Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal
 
-30-12-2026 15:08
+30-12-2026 14:33
 
 Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
 
