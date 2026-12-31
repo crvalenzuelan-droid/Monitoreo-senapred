@@ -1,16 +1,16 @@
 [
   {
-    "id_alerta": "Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal|30-12-2026 20:28",
-    "accion": "Monitoreo",
+    "id_alerta": "Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal|31-12-2026 14:16",
+    "accion": "Se declara",
     "tipo": "Roja",
     "prioridad": "Alta",
     "region": "Metropolitana",
     "nivel_cobertura": "Comuna",
     "ubicacion_cobertura": "lampa",
-    "fecha_senapred": "30-12-2026 20:28",
-    "titulo": "Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal",
+    "fecha_senapred": "31-12-2026 14:16",
+    "titulo": "Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
-    "detalle": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED, respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\n\nNombre del incendio\n\n\t\n\nLamparaiso\n\n\n\n\nEstado\n\n\t\n\nEn combate\n\n\n\n\nSuperficie\n\n\t\n\n220 (ha)\n\n\n\n\nRecursos\n\n\t\n\nbomberos de Colina-Lampa y Tiltil, 6 brigadas, 7 técnicos, 4 Helicóptero, 1 Avión cisterna, 1 Camión, 1 Maquinaria pesada, 1 Puesto de mando y 1 UAD.13B-27.\n\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la Comuna de Lampa, por incendio forestal, que se encuentra vigente desde el 30 de diciembre de 2026.\n\nMonitoreo Alerta Roja para la comuna de Lampa por incendio forestal\n\n30-12-2026 18:43\n\nSe declara Alerta Roja para la comuna de Lampa por incendio forestal\n\n30-12-2026 16:21"
+    "detalle": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\n\n\n\n\nNombre del incendio\n\n\t\n\nLamparaiso\n\n\n\n\nEstado\n\n\t\n\nEn combate\n\n\n\n\nSuperficie\n\n\t\n\n295 hectáreas\n\n\n\nObservaciones\n\t\nCONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica.\n\n\n\nRecursos\n\n\t\n\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n\n4 brigadas, 3 técnicos, 4 Helicópteros, 1 Avión cisterna, 2 camiones cisterna y 1 unidad de prevención CONAF\n\n\n\n\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED cancela la Alerta Roja y declara Alerta Amarilla para la comuna de Lampa por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\n\nCon la declaración de la Alerta Amarilla, se alistarán escalonadamente los recursos necesarios, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres; para intervenir de acuerdo a la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.\n\n\nMonitoreo Alerta Roja para la comuna de Lampa por incendio forestal\n\n31-12-2026 13:01\n\nMonitoreo Alerta Roja para la Comuna de Lampa por incendio forestal\n\n30-12-2026 20:28\n\nMonitoreo Alerta Roja para la comuna de Lampa por incendio forestal\n\n30-12-2026 18:43\n\nSe declara Alerta Roja para la comuna de Lampa por incendio forestal\n\n30-12-2026 16:21"
   },
   {
     "id_alerta": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales|30-12-2026 16:40",

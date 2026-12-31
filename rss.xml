@@ -5,14 +5,14 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Thu, 31 Dec 2026 16:21:30 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:04:21 GMT</lastBuildDate>
 
 <item>
-<title><![CDATA[Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal]]></title>
+<title><![CDATA[Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal|30-12-2026 20:28]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Metropolitana|Prioridad=Alta|Fecha=30-12-2026 20:28|NivelCobertura=Comuna|UbicacionCobertura=lampa]]></description>
-<pubDate>Thu, 31 Dec 2026 16:21:30 GMT</pubDate>
+<guid isPermaLink="false"><![CDATA[Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal|31-12-2026 14:16]]></guid>
+<description><![CDATA[Accion=Se declara|Tipo=Roja|Region=Metropolitana|Prioridad=Alta|Fecha=31-12-2026 14:16|NivelCobertura=Comuna|UbicacionCobertura=lampa]]></description>
+<pubDate>Thu, 31 Dec 2026 18:04:21 GMT</pubDate>
 </item>
 
 <item>
@@ -20,7 +20,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-amenaza-de-incendios-forestales-2026-12-30-20-02-25</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales|30-12-2026 16:40]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=30-12-2026 16:40|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
-<pubDate>Thu, 31 Dec 2026 16:21:30 GMT</pubDate>
+<pubDate>Thu, 31 Dec 2026 18:04:21 GMT</pubDate>
 </item>
 
 <item>
@@ -28,7 +28,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-las-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-30-15-50-30</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas|30-12-2026 15:49]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Antofagasta|Prioridad=Baja|Fecha=30-12-2026 15:49|NivelCobertura=Región|UbicacionCobertura=Antofagasta]]></description>
-<pubDate>Thu, 31 Dec 2026 16:21:30 GMT</pubDate>
+<pubDate>Thu, 31 Dec 2026 18:04:21 GMT</pubDate>
 </item>
 
 <item>
@@ -36,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas|30-12-2026 15:45]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=30-12-2026 15:45|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Thu, 31 Dec 2026 16:21:30 GMT</pubDate>
+<pubDate>Thu, 31 Dec 2026 18:04:21 GMT</pubDate>
 </item>
 
 <item>
@@ -44,7 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida|30-12-2026 15:41]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Coquimbo|Prioridad=Media|Fecha=30-12-2026 15:41|NivelCobertura=Comuna|UbicacionCobertura=la higuera,combarbala,la serena,andacollo,punitaqui,los vilos,coquimbo,canela]]></description>
-<pubDate>Thu, 31 Dec 2026 16:21:30 GMT</pubDate>
+<pubDate>Thu, 31 Dec 2026 18:04:21 GMT</pubDate>
 </item>
 
 </channel>

@@ -18,9 +18,9 @@ Limpiar Filtros
 <<
 >>
 
-Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal
+Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal
 
-30-12-2026 20:28
+31-12-2026 14:16
 
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
 
