@@ -18,13 +18,25 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
+
+31-12-2026 21:39
+
+Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal
+
+31-12-2026 19:17
+
+Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
+
+31-12-2026 19:06
+
+Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+
+31-12-2026 19:01
+
 Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales
 
 31-12-2026 16:17
-
-Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal
-
-31-12-2026 14:16
 
 Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales
 
@@ -34,25 +46,13 @@ Se declara Alerta Temprana Preventiva para la provincia de El Loa y las comunas 
 
 30-12-2026 15:49
 
-Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas
-
-30-12-2026 15:45
-
 Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida
 
 30-12-2026 15:41
 
-Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
-
-30-12-2026 15:15
-
 Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales
 
 30-12-2026 12:28
-
-Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico
-
-30-12-2026 11:37
 
 Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida
 
@@ -121,10 +121,6 @@ Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida
 Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales
 
 19-12-2026 21:43
-
-Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán
-
-18-12-2026 16:36
 
 Ayuda
 Biblio GRD
