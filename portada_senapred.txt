@@ -18,6 +18,18 @@ Limpiar Filtros
 <<
 >>
 
+Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
+
+01-01-2027 13:55
+
+Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas
+
+01-01-2027 13:53
+
+Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
+
+01-01-2027 13:49
+
 Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 
 31-12-2026 21:39
@@ -25,14 +37,6 @@ Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde
 Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal
 
 31-12-2026 19:17
-
-Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico
-
-31-12-2026 19:06
-
-Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico
-
-31-12-2026 19:01
 
 Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales
 
@@ -85,10 +89,6 @@ Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las co
 Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde
 
 28-12-2026 14:21
-
-Se declara Alerta Amarilla para la Región de O’Higgins por calor intenso
-
-28-12-2026 14:01
 
 Se declara Alerta Temprana Preventiva para la región del Maule por amenaza de incendios forestales
 

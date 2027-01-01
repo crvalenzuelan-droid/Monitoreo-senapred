@@ -1,5 +1,44 @@
 [
   {
+    "id_alerta": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico|01-01-2027 13:55",
+    "accion": "Monitoreo",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "Tarapacá",
+    "nivel_cobertura": "Provincia",
+    "ubicacion_cobertura": "tamarugal",
+    "fecha_senapred": "01-01-2027 13:55",
+    "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) se encuentra vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A728\n\n\t\n\nProbables tormentas eléctricas en sectores de precordillera y cordillera de la región.\n\n\t\n\n31-12\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A729\n\n\t\n\nPrecipitaciones normales a moderadas en sectores de precordillera y cordillera de la región.\n\n\t\n\n01-01\n\n\t\n\n02-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAdemás, SERNAGEOMIN según la minuta técnica por remoción en masa indica que, sobre la base de las condiciones pronosticadas por la DMC, la posibilidad de ocurrencia de aluviones (flujos de detritos) y derrumbes (deslizamientos, caídas de rocas) es Alta para precordillera y cordillera y Baja para el resto de la región.\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Tarapacá mantiene la Alerta Temprana Preventiva por evento meteorológico para la provincia del Tamarugal, que se encuentra vigente desde el 30 de diciembre de 2026 y hasta que las condiciones así lo ameriten.\n\nCon el monitoreo de esta alerta temprana preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n31-12-2026 19:01\n\nSe declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico\n\n30-12-2026 11:37\n\nSe declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n27-12-2026 14:03\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n27-12-2026 02:57\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n26-12-2026 21:05\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n26-12-2026 18:08\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n25-12-2026 18:46\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n25-12-2026 00:59\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 16:27\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 15:37\n\nSe declara Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 10:25"
+  },
+  {
+    "id_alerta": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas|01-01-2027 13:53",
+    "accion": "Se declara",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "La Araucanía",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "La Araucanía",
+    "fecha_senapred": "01-01-2027 13:53",
+    "titulo": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2027-01-01-13-53-49",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A1\n\n\t\n\nProbables tormentas eléctricas en valle, precordillera y cordillera de la región.\n\n\t\n\n02-01\n\n\t\n\n02-01\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía declara Alerta Temprana Preventiva regional por tormentas eléctricas, vigente desde hoy y hasta que las condiciones así lo ameriten.\n\nA partir de la Alerta Temprana Preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias."
+  },
+  {
+    "id_alerta": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico|01-01-2027 13:49",
+    "accion": "Monitoreo",
+    "tipo": "ATP",
+    "prioridad": "Baja",
+    "region": "Arica y Parinacota",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "Arica y Parinacota",
+    "fecha_senapred": "01-01-2027 13:49",
+    "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A728\n\n\t\n\nProbables tormentas eléctricas en precordillera y cordillera.\n\n\t\n\n31-12\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A729\n\n\t\n\nPrecipitaciones normales a moderadas en sectores de precordillera y cordillera.\n\n\t\n\n01-01\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAdemás, SERNAGEOMIN según la minuta técnica por remoción en masa indica que, sobre la base de las condiciones pronosticadas por la DMC, la posibilidad de ocurrencia de aluviones (flujos de detritos) y derrumbes (deslizamientos, caídas de rocas) es Alta para precordillera y cordillera y Baja para el resto de la región.\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota mantiene la Alerta Temprana Preventiva por evento meteorológico para la Provincia de Parinacota y comuna de Camarones, que se mantiene vigente desde el 30 de diciembre de 2026 y hasta que las condiciones así lo ameriten.\n\nA partir esta alerta temprana preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.\n\nSe modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico\n\n31-12-2026 19:06\n\nSe declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas\n\n30-12-2026 15:45"
+  },
+  {
     "id_alerta": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|31-12-2026 21:39",
     "accion": "Monitoreo",
     "tipo": "Roja",
@@ -24,44 +63,5 @@
     "titulo": "Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
     "detalle": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\n\n\n\n\nNombre del incendio\n\n\t\n\nLamparaiso\n\n\n\n\nEstado\n\n\t\n\nEn combate\n\n\n\n\nSuperficie\n\n\t\n\n360 hectáreas\n\n\n\nObservaciones\n\t\nCONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica.\n\n\n\nRecursos\n\n\t\n\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n\n6 brigadas, 3 técnicos, 4 helicópteros, 2 aviones cisterna, 1 avión de coordinación, 2 camiones cisterna y 1 unidad de prevención CONAF\n\n\n\n\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Amarilla para la Comuna de Lampa por incendio forestal, que se encuentra vigente desde el 31 de diciembre de 2026.\n\n\n​\n\nSe declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal\n\n31-12-2026 14:16\n\nMonitoreo Alerta Roja para la comuna de Lampa por incendio forestal\n\n31-12-2026 13:01\n\nMonitoreo Alerta Roja para la Comuna de Lampa por incendio forestal\n\n30-12-2026 20:28\n\nMonitoreo Alerta Roja para la comuna de Lampa por incendio forestal\n\n30-12-2026 18:43\n\nSe declara Alerta Roja para la comuna de Lampa por incendio forestal\n\n30-12-2026 16:21"
-  },
-  {
-    "id_alerta": "Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico|31-12-2026 19:06",
-    "accion": "Se modifica",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Arica y Parinacota",
-    "nivel_cobertura": "Región",
-    "ubicacion_cobertura": "Arica y Parinacota",
-    "fecha_senapred": "31-12-2026 19:06",
-    "titulo": "Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A728\n\n\t\n\nProbables tormentas eléctricas en precordillera y cordillera.\n\n\t\n\n31-12\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A729\n\n\t\n\nPrecipitaciones normales a moderadas en sectores de precordillera y cordillera.\n\n\t\n\n01-01\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota modifica el evento de la Alerta Temprana Preventiva a evento meteorológico para la provincia de Parinacota y comuna de Camarones, que se mantiene vigente desde el 30 de diciembre de 2026 y hasta que las condiciones así lo ameriten.\n\nA partir esta alerta temprana preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.\n\nSe declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas\n\n30-12-2026 15:45"
-  },
-  {
-    "id_alerta": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico|31-12-2026 19:01",
-    "accion": "Monitoreo",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Tarapacá",
-    "nivel_cobertura": "Provincia",
-    "ubicacion_cobertura": "tamarugal",
-    "fecha_senapred": "31-12-2026 19:01",
-    "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) se encuentra vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nEnlace\n\n\n\n\nAviso A728\n\n\t\n\nProbables tormentas eléctricas en sectores de precordillera y cordillera de la región.\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A729\n\n\t\n\nPrecipitaciones normales a moderadas en sectores de precordillera y cordillera de la región.\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Tarapacá mantiene la Alerta Temprana Preventiva por evento meteorológico para la provincia del Tamarugal, que se encuentra vigente desde el 30 de diciembre de 2026 y hasta que las condiciones así lo ameriten.\n\nCon el monitoreo de esta alerta temprana preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.\n\nSe declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico\n\n30-12-2026 11:37\n\nSe declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n27-12-2026 14:03\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n27-12-2026 02:57\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n26-12-2026 21:05\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n26-12-2026 18:08\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n25-12-2026 18:46\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n25-12-2026 00:59\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 16:27\n\nMonitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 15:37\n\nSe declara Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico\n\n24-12-2026 10:25"
-  },
-  {
-    "id_alerta": "Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales|31-12-2026 16:17",
-    "accion": "Se declara",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Magallanes",
-    "nivel_cobertura": "Provincia",
-    "ubicacion_cobertura": "ultima esperanza,magallanes",
-    "fecha_senapred": "31-12-2026 16:17",
-    "titulo": "Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-y-ultima-esperanza-por-amenaza-de-incendios-forestales-2026-12-31-16-18-22",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), mediante la Actualización del Aviso Meteorológico CNA B12 06/2026, se prevé que, para el sábado 02 de enero de 2027, las variables meteorológicas de temperatura, humedad relativa y viento en superficie alcancen valores que podrían favorecer la propagación de incendios forestales en la Región de Magallanes. Asimismo, se pronostican las siguientes condiciones en la zona interior de la región: Temperatura máxima: entre 21 °C y 23 °C. Humedad relativa: entre 45% y 55%. Viento en superficie: dirección suroeste (SW) con intensidades de 30 a 40 km/h y rachas de hasta 50 km/h.\n\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Provincial por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten. \n\nA partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire libre, no realicen actividades que puedan ocasionar chispas en zonas de vegetación -como utilización de maquinaria- e informen de inmediato la presencia de humo o focos de incendio a los organismos de respuesta. Por otra parte, el SINAPRED refuerza la vigilancia permanente del territorio generando el alistamiento de capacidades operativas para responder oportunamente."
   }
 ]

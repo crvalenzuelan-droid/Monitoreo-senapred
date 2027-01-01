@@ -5,14 +5,38 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Fri, 01 Jan 2027 09:47:40 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:48:35 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico|01-01-2027 13:55]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Tarapacá|Prioridad=Baja|Fecha=01-01-2027 13:55|NivelCobertura=Provincia|UbicacionCobertura=tamarugal]]></description>
+<pubDate>Fri, 01 Jan 2027 17:48:35 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2027-01-01-13-53-49</link>
+<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas|01-01-2027 13:53]]></guid>
+<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=01-01-2027 13:53|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
+<pubDate>Fri, 01 Jan 2027 17:48:35 GMT</pubDate>
+</item>
+
+<item>
+<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34</link>
+<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico|01-01-2027 13:49]]></guid>
+<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=01-01-2027 13:49|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
+<pubDate>Fri, 01 Jan 2027 17:48:35 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde|31-12-2026 21:39]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Roja|Region=Atacama|Prioridad=Alta|Fecha=31-12-2026 21:39|NivelCobertura=Comuna|UbicacionCobertura=alto del carmen]]></description>
-<pubDate>Fri, 01 Jan 2027 09:47:40 GMT</pubDate>
+<pubDate>Fri, 01 Jan 2027 17:48:35 GMT</pubDate>
 </item>
 
 <item>
@@ -20,31 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal|31-12-2026 19:17]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Metropolitana|Prioridad=Media|Fecha=31-12-2026 19:17|NivelCobertura=Comuna|UbicacionCobertura=lampa]]></description>
-<pubDate>Fri, 01 Jan 2027 09:47:40 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34</link>
-<guid isPermaLink="false"><![CDATA[Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico|31-12-2026 19:06]]></guid>
-<description><![CDATA[Accion=Se modifica|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=31-12-2026 19:06|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Fri, 01 Jan 2027 09:47:40 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico|31-12-2026 19:01]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Tarapacá|Prioridad=Baja|Fecha=31-12-2026 19:01|NivelCobertura=Provincia|UbicacionCobertura=tamarugal]]></description>
-<pubDate>Fri, 01 Jan 2027 09:47:40 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-y-ultima-esperanza-por-amenaza-de-incendios-forestales-2026-12-31-16-18-22</link>
-<guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales|31-12-2026 16:17]]></guid>
-<description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Magallanes|Prioridad=Baja|Fecha=31-12-2026 16:17|NivelCobertura=Provincia|UbicacionCobertura=ultima esperanza,magallanes]]></description>
-<pubDate>Fri, 01 Jan 2027 09:47:40 GMT</pubDate>
+<pubDate>Fri, 01 Jan 2027 17:48:35 GMT</pubDate>
 </item>
 
 </channel>
