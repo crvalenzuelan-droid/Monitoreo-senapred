@@ -5,14 +5,22 @@
 <link>https://www.senapred.cl</link>
 <description>Alertas SENAPRED</description>
 <language>es-cl</language>
-<lastBuildDate>Fri, 01 Jan 2027 22:57:51 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 03:31:50 GMT</lastBuildDate>
+
+<item>
+<title><![CDATA[Se cancela Alerta Amarilla para la Región de Ñuble por calor intenso]]></title>
+<link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-uble-por-calor-intenso-2026-12-28-18-56-06</link>
+<guid isPermaLink="false"><![CDATA[Se cancela Alerta Amarilla para la Región de Ñuble por calor intenso|02-01-2027 00:29]]></guid>
+<description><![CDATA[Accion=Se cancela|Tipo=Amarilla|Region=Ñuble|Prioridad=Media|Fecha=02-01-2027 00:29|NivelCobertura=Región|UbicacionCobertura=Ñuble]]></description>
+<pubDate>Sat, 02 Jan 2027 03:31:50 GMT</pubDate>
+</item>
 
 <item>
 <title><![CDATA[Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida]]></title>
 <link>https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida|01-01-2027 19:34]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=Amarilla|Region=Coquimbo|Prioridad=Media|Fecha=01-01-2027 19:34|NivelCobertura=Comuna|UbicacionCobertura=la higuera,combarbala,la serena,andacollo,punitaqui,los vilos,coquimbo,canela]]></description>
-<pubDate>Fri, 01 Jan 2027 22:57:51 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 03:31:50 GMT</pubDate>
 </item>
 
 <item>
@@ -20,7 +28,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-tormentas-electricas-2027-01-01-18-05-38</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de Los Lagos por tormentas eléctricas|01-01-2027 18:03]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=Los Lagos|Prioridad=Baja|Fecha=01-01-2027 18:03|NivelCobertura=Región|UbicacionCobertura=Los Lagos]]></description>
-<pubDate>Fri, 01 Jan 2027 22:57:51 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 03:31:50 GMT</pubDate>
 </item>
 
 <item>
@@ -28,7 +36,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18</link>
 <guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico|01-01-2027 13:55]]></guid>
 <description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Tarapacá|Prioridad=Baja|Fecha=01-01-2027 13:55|NivelCobertura=Provincia|UbicacionCobertura=tamarugal]]></description>
-<pubDate>Fri, 01 Jan 2027 22:57:51 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 03:31:50 GMT</pubDate>
 </item>
 
 <item>
@@ -36,15 +44,7 @@
 <link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2027-01-01-13-53-49</link>
 <guid isPermaLink="false"><![CDATA[Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas|01-01-2027 13:53]]></guid>
 <description><![CDATA[Accion=Se declara|Tipo=ATP|Region=La Araucanía|Prioridad=Baja|Fecha=01-01-2027 13:53|NivelCobertura=Región|UbicacionCobertura=La Araucanía]]></description>
-<pubDate>Fri, 01 Jan 2027 22:57:51 GMT</pubDate>
-</item>
-
-<item>
-<title><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico]]></title>
-<link>https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34</link>
-<guid isPermaLink="false"><![CDATA[Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico|01-01-2027 13:49]]></guid>
-<description><![CDATA[Accion=Monitoreo|Tipo=ATP|Region=Arica y Parinacota|Prioridad=Baja|Fecha=01-01-2027 13:49|NivelCobertura=Región|UbicacionCobertura=Arica y Parinacota]]></description>
-<pubDate>Fri, 01 Jan 2027 22:57:51 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 03:31:50 GMT</pubDate>
 </item>
 
 </channel>

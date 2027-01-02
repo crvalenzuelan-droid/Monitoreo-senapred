@@ -1,5 +1,18 @@
 [
   {
+    "id_alerta": "Se cancela Alerta Amarilla para la Región de Ñuble por calor intenso|02-01-2027 00:29",
+    "accion": "Se cancela",
+    "tipo": "Amarilla",
+    "prioridad": "Media",
+    "region": "Ñuble",
+    "nivel_cobertura": "Región",
+    "ubicacion_cobertura": "Ñuble",
+    "fecha_senapred": "02-01-2027 00:29",
+    "titulo": "Se cancela Alerta Amarilla para la Región de Ñuble por calor intenso",
+    "url": "https://www.senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-uble-por-calor-intenso-2026-12-28-18-56-06",
+    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de Ñuble:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nEnlace\n\n\n\n\nAlerta AA217-1\n\n\t\n\nEvento de altas temperaturas extremas en cordillera de la costa, valle y precordillera.\n\n\t\n\nAbrir Aquí\n\n\n\n\nDel mismo modo, no se prevén eventos con temperaturas máximas que igualen o superen los 34°C durante los próximos días en la región.\n\n\n\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED Ñuble cancela la Alerta Amarilla Regional por calor intenso, que se mantenía vigente desde el 28 de diciembre de 2026.\n\nSe declara Alerta Amarilla para la Región de Ñuble por calor intenso\n\n28-12-2026 18:13"
+  },
+  {
     "id_alerta": "Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida|01-01-2027 19:34",
     "accion": "Monitoreo",
     "tipo": "Amarilla",
@@ -50,18 +63,5 @@
     "titulo": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas",
     "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2027-01-01-13-53-49",
     "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A1\n\n\t\n\nProbables tormentas eléctricas en valle, precordillera y cordillera de la región.\n\n\t\n\n02-01\n\n\t\n\n02-01\n\n\t\n\nAbrir aquí\n\n\n\n\nEn consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía declara Alerta Temprana Preventiva regional por tormentas eléctricas, vigente desde hoy y hasta que las condiciones así lo ameriten.\n\nA partir de la Alerta Temprana Preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias."
-  },
-  {
-    "id_alerta": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico|01-01-2027 13:49",
-    "accion": "Monitoreo",
-    "tipo": "ATP",
-    "prioridad": "Baja",
-    "region": "Arica y Parinacota",
-    "nivel_cobertura": "Región",
-    "ubicacion_cobertura": "Arica y Parinacota",
-    "fecha_senapred": "01-01-2027 13:49",
-    "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
-    "url": "https://www.senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34",
-    "detalle": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota:\n\n\n\n\nAlertamiento\n\n\t\n\nPronóstico\n\n\t\n\nInicio\n\n\t\n\nFin\n\n\t\n\nEnlace\n\n\n\n\nAviso A728\n\n\t\n\nProbables tormentas eléctricas en precordillera y cordillera.\n\n\t\n\n31-12\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAviso A729\n\n\t\n\nPrecipitaciones normales a moderadas en sectores de precordillera y cordillera.\n\n\t\n\n01-01\n\n\t\n\n03-01\n\n\t\n\nAbrir aquí\n\n\n\n\nAdemás, SERNAGEOMIN según la minuta técnica por remoción en masa indica que, sobre la base de las condiciones pronosticadas por la DMC, la posibilidad de ocurrencia de aluviones (flujos de detritos) y derrumbes (deslizamientos, caídas de rocas) es Alta para precordillera y cordillera y Baja para el resto de la región.\n\nEn consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota mantiene la Alerta Temprana Preventiva por evento meteorológico para la Provincia de Parinacota y comuna de Camarones, que se mantiene vigente desde el 30 de diciembre de 2026 y hasta que las condiciones así lo ameriten.\n\nA partir esta alerta temprana preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.\n\nSe modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico\n\n31-12-2026 19:06\n\nSe declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas\n\n30-12-2026 15:45"
   }
 ]
